@@ -1,233 +1,655 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="he" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UoonLiX | Early Access</title>
-  <meta name="description" content="UoonLiX: Complex within. Simple for you. Find the exact point where users get stuck. Request early access.">
+  <title>UoonLiX | איפה המשתמשים נתקעים, ולמה</title>
+  <meta name="description" content="UoonLiX: Complex within. Simple for you. שולחים כמה צילומי מסך של תהליך אחד ומקבלים אבחון מדויק של נקודת העצירה והשינוי האחד ששווה לבדוק.">
   <link rel="canonical" href="https://uoonlix.com/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://uoonlix.com/">
   <meta property="og:title" content="UoonLiX | Complex within. Simple for you.">
-  <meta property="og:description" content="Find the exact point where users get stuck. Request early access to UoonLiX.">
+  <meta property="og:description" content="איפה המשתמשים נתקעים, למה, ומה הדבר האחד ששווה לבדוק. בלי גישה למייל, לנתונים או לקוד.">
   <meta property="og:image" content="https://uoonlix.com/assets/og-card.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="UoonLiX | Complex within. Simple for you.">
-  <meta name="twitter:description" content="Find the exact point where users get stuck. Request early access to UoonLiX.">
+  <meta name="twitter:description" content="Where users get stuck, why, and the one thing worth testing.">
   <meta name="twitter:image" content="https://uoonlix.com/assets/og-card.png">
-  <link rel="icon" type="image/svg+xml" href="assets/UoonLiX_logo_v2.svg">
+  <link rel="icon" type="image/svg+xml" href="assets/UoonLiX_swirl.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body id="top">
-  <div class="top-accent" aria-hidden="true"></div>
-  <div class="ambient-glow" aria-hidden="true"></div>
+<body id="top" data-page="home">
+  <!-- Shared SVG gradient definition for the warm X signal (used ONLY on the X mark) -->
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs>
+      <linearGradient id="uoonlix-x-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#FFA528"></stop>
+        <stop offset="48%" stop-color="#F65B20"></stop>
+        <stop offset="100%" stop-color="#E12319"></stop>
+      </linearGradient>
+    </defs>
+  </svg>
 
-  <div class="page-shell">
-    <header class="site-header">
-      <a href="#top" class="brand-link" aria-label="UoonLiX home">
-        <img
-          src="assets/UoonLiX_logo_v2.svg"
-          alt="UoonLiX"
-          class="brand-logo"
-          width="88"
-          height="88"
-        >
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="UoonLiX">
+        <img src="assets/UoonLiX_swirl.svg" alt="" class="brand-swirl" width="50" height="48" aria-hidden="true">
+        <span class="brand-wordmark" dir="ltr"><span class="wm-uoon">Uoon</span><span class="wm-li">Li</span><span class="wm-x">X</span></span>
       </a>
 
-      <nav class="lang-switch" aria-label="Language selector" dir="ltr">
-        <button
-          type="button"
-          class="lang-btn is-active"
-          data-lang-btn="en"
-          aria-pressed="true"
-          lang="en"
-        >EN</button>
-        <button
-          type="button"
-          class="lang-btn"
-          data-lang-btn="he"
-          aria-pressed="false"
-          lang="he"
-        >עברית</button>
+      <nav class="header-nav" aria-label="ניווט ראשי" data-i18n-aria="navAria">
+        <a href="#case" class="nav-link" data-i18n="navCase">תיק לדוגמה</a>
+        <a href="#how-it-works" class="nav-link" data-i18n="navHow">איך זה עובד</a>
+        <a href="pilot.html" class="nav-link" data-i18n="navPilot">פיילוט</a>
       </nav>
-    </header>
 
-    <main class="main-content">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="eyebrow">
-          <span class="eyebrow-dot" aria-hidden="true"></span>
-          <span id="eyebrow-text">Early access</span>
+      <div class="header-actions">
+        <a href="pilot.html" class="btn btn-primary btn-sm" data-i18n="navCta">לשלוח תהליך</a>
+        <button type="button" class="lang-toggle" data-lang-toggle aria-label="Switch language to English">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-spine">
+    <!-- 2.2 HERO -->
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <svg class="hero-ambient-flow" viewBox="0 0 1440 420" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-40 310 C 210 210, 420 385, 680 230 C 900 98, 1130 290, 1480 140" fill="none" stroke="rgba(40,179,210,0.16)" stroke-width="2"></path>
+        <path d="M-40 355 C 260 250, 490 420, 760 270 C 980 148, 1190 320, 1480 190" fill="none" stroke="rgba(22,56,138,0.08)" stroke-width="1.5"></path>
+      </svg>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-meta-bar">
+            <a href="#case" class="hero-x-anchor" dir="ltr">
+              <svg class="hero-x-anchor-icon" width="44" height="16" viewBox="0 0 44 16" aria-hidden="true">
+                <path d="M2 8 C2 4.5, 6 4.5, 8.5 8 C11 11.5, 15 11.5, 15 8 C15 4.5, 11 4.5, 8.5 8 C6 11.5, 2 11.5, 2 8 Z" fill="none" stroke="#16388A" stroke-width="1.5"></path>
+                <line x1="15" y1="8" x2="32" y2="8" stroke="#28B3D2" stroke-width="1.6"></line>
+                <circle cx="24" cy="8" r="2.2" fill="#FFFFFF" stroke="#28B3D2" stroke-width="1.5"></circle>
+                <line x1="34" y1="4.5" x2="41" y2="11.5" stroke="url(#uoonlix-x-grad)" stroke-width="2.2" stroke-linecap="square"></line>
+                <line x1="41" y1="4.5" x2="34" y2="11.5" stroke="url(#uoonlix-x-grad)" stroke-width="2.2" stroke-linecap="square"></line>
+              </svg>
+              <span>Where is the X?</span>
+            </a>
+            <span class="tagline-line" dir="ltr">Complex within. Simple for you.</span>
+          </div>
+          <h1 id="hero-heading" class="hero-title" data-i18n="heroTitle">איפה המשתמשים נתקעים, למה, ומה הדבר האחד ששווה לבדוק.</h1>
+          <p class="hero-lead" data-i18n-html="heroLeadHtml">שולחים ל-<span dir="ltr" class="brand-inline">UoonLiX</span> כמה צילומי מסך של תהליך אחד: הרשמה, הזמנה, קביעת תור. מקבלים אבחון של נקודת העצירה. ואם לא צריך לגעת בכלום, זו התשובה שתקבלו.</p>
+          <div class="hero-ctas">
+            <a href="#case" class="btn btn-primary" data-i18n="heroCtaPrimary">למצוא את ה-X בתיק לדוגמה</a>
+            <a href="pilot.html" class="btn btn-secondary" data-i18n="heroCtaSecondary">לשלוח תהליך לפיילוט</a>
+          </div>
+          <p class="hero-trust" data-i18n="heroTrust">אבחון ממוקד בלי אינטגרציה, על בסיס ראיות ולא ניחושים. בלי גישה למייל, לנתונים או לקוד.</p>
         </div>
 
-        <h1 id="hero-title" class="hero-title">Find the exact point where users get stuck.</h1>
+        <!-- Hero Visual: 3 mini signup screens + turquoise path breaking at warm X on screen 2 + short report card -->
+        <aside class="hero-visual" aria-label="דוגמה מומצאת של קלט ופלט" data-i18n-aria="heroVisualAria">
+          <div class="hero-visual-top">
+            <span data-i18n="heroVisualFlow">קלט: 3 מסכי הרשמה. פלט: דוח קצר.</span>
+            <span class="invented-tag" data-i18n="heroInventedTag">דוגמה מומצאת</span>
+          </div>
 
-        <p class="hero-tagline" dir="ltr">
-          <svg class="tagline-sparkle" width="10" height="10" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M8 0.5Q8.65 7.35 15.5 8Q8.65 8.65 8 15.5Q7.35 8.65 0.5 8Q7.35 7.35 8 0.5Z" fill="#28B3D2"/>
-          </svg>
-          <span>Complex within. Simple for you.</span>
-          <svg class="tagline-sparkle" width="10" height="10" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M8 0.5Q8.65 7.35 15.5 8Q8.65 8.65 8 15.5Q7.35 8.65 0.5 8Q7.35 7.35 8 0.5Z" fill="#16388A"/>
-          </svg>
-        </p>
+          <div class="hero-path-wrap" aria-hidden="true">
+            <svg class="hero-path-svg" viewBox="0 0 360 36" preserveAspectRatio="xMidYMid meet">
+              <path d="M12 18 C12 11.5, 20 11.5, 24.5 18 C29 24.5, 37 24.5, 37 18 C37 11.5, 29 11.5, 24.5 18 C20 24.5, 12 24.5, 12 18 Z" fill="none" stroke="rgba(22,56,138,0.58)" stroke-width="1.8"></path>
+              <path d="M37 18 C45 18, 50 18, 60 18" fill="none" stroke="rgba(40,179,210,0.65)" stroke-width="1.8"></path>
+              <path d="M60 18 C100 6, 140 30, 180 18 C220 6, 265 30, 306 18" class="hero-path-base"></path>
+              <path d="M60 18 C100 6, 140 30, 180 18" class="hero-path-active"></path>
+              <circle cx="60" cy="18" r="8" fill="rgba(40,179,210,0.16)"></circle>
+              <circle cx="60" cy="18" r="4.5" fill="#FFFFFF" stroke="#28B3D2" stroke-width="2"></circle>
+              <circle cx="120" cy="18" r="2.8" fill="#28B3D2"></circle>
+              <circle cx="306" cy="18" r="4.4" fill="#F4F8FB" stroke="rgba(22,56,138,0.34)" stroke-width="1.6"></circle>
+              <g class="hero-path-x">
+                <circle cx="180" cy="18" r="11" fill="rgba(246,91,32,0.12)"></circle>
+                <line x1="173.5" y1="11.5" x2="186.5" y2="24.5" stroke="url(#uoonlix-x-grad)" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="186.5" y1="11.5" x2="173.5" y2="24.5" stroke="url(#uoonlix-x-grad)" stroke-width="3.2" stroke-linecap="round"></line>
+              </g>
+            </svg>
+          </div>
 
-        <p id="hero-sub" class="hero-sub">
-          Most product friction hides in plain sight. <span dir="ltr" class="brand-inline">UoonLiX</span> turns a complex user journey into one clear answer: what matters, why it happens, and what is actually worth changing.
-        </p>
+          <div class="hero-mini-screens">
+            <div class="mini-screen">
+              <div class="mini-screen-head">
+                <span>01</span>
+                <span data-i18n="heroMini1Head">הרשמה</span>
+              </div>
+              <div class="mini-field" data-i18n="heroMini1Email">מייל</div>
+              <div class="mini-field" data-i18n="heroMini1Pass">סיסמה</div>
+              <div class="mini-btn" data-i18n="heroMini1Btn">המשך</div>
+            </div>
 
-        <div class="access-wrap">
-          <div class="access-card" id="access-card">
-            <form id="early-access-form" class="access-form" novalidate>
-              <div class="form-primary-row">
-                <label for="email-input" class="sr-only" id="email-label">Work or personal email</label>
-                <input
-                  id="email-input"
-                  name="email"
-                  type="email"
-                  inputmode="email"
-                  autocomplete="email"
-                  dir="ltr"
-                  placeholder="name@company.com"
-                  required
-                  aria-describedby="form-feedback form-micro-note"
-                  class="email-input"
-                >
-                <button type="submit" id="submit-btn" class="submit-btn">
-                  <span id="submit-btn-text">Get early access</span>
-                  <svg class="btn-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                    <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            <div class="mini-screen is-stuck">
+              <div class="mini-screen-head">
+                <span>02</span>
+                <span data-i18n="heroMini2Head">אימות</span>
+              </div>
+              <div class="mini-field mini-field-stuck">
+                <span data-i18n="heroMini2Phone">מספר טלפון</span>
+                <span class="mini-x-badge" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 14 14">
+                    <line x1="2.5" y1="2.5" x2="11.5" y2="11.5" stroke="url(#uoonlix-x-grad)" stroke-width="2.8" stroke-linecap="square"></line>
+                    <line x1="11.5" y1="2.5" x2="2.5" y2="11.5" stroke="url(#uoonlix-x-grad)" stroke-width="2.8" stroke-linecap="square"></line>
                   </svg>
-                </button>
+                </span>
               </div>
+              <div class="mini-btn" data-i18n="heroMini2Btn">שליחה</div>
+            </div>
 
-              <div class="form-optional-row">
-                <label for="flow-input" class="sr-only" id="flow-label">Optional: what product or flow would you test first?</label>
-                <input
-                  id="flow-input"
-                  name="flow_note"
-                  type="text"
-                  maxlength="160"
-                  placeholder="Optional: what product or flow would you test first?"
-                  class="flow-input"
-                >
+            <div class="mini-screen is-unreachable">
+              <div class="mini-screen-head">
+                <span>03</span>
+                <span data-i18n="heroMini3Head">החשבון מוכן</span>
               </div>
-
-                            <div class="hp-field" aria-hidden="true">
-                <label for="website-hp">Website</label>
-                <input id="website-hp" name="website" type="text" tabindex="-1" autocomplete="off">
-              </div>
-
-              <p id="form-feedback" class="form-feedback" role="alert" aria-live="polite" hidden></p>
-            </form>
-
-            <div id="form-confirmation" class="form-confirmation" role="status" aria-live="polite" hidden>
-              <div class="confirm-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                  <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.6"/>
-                  <path d="M6.3 10.2L8.8 12.7L13.9 7.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </div>
-              <div class="confirm-body">
-                <p id="confirm-title" class="confirm-title">You are on the early access list.</p>
-                <p id="confirm-detail" class="confirm-detail"></p>
-              </div>
-              <button type="button" id="confirm-reset-btn" class="confirm-reset-btn">Use another email</button>
+              <div class="mini-field" data-i18n="heroMini3Body">כניסה למוצר</div>
+              <div class="mini-btn is-muted" data-i18n="heroMini3Btn">סיום</div>
             </div>
           </div>
 
-          <p id="form-micro-note" class="form-micro-note">
-            No spam. No launch-date promises. Just early access when your spot opens.
-          </p>
-          <p id="form-privacy-note" class="form-privacy-note">
-            Privacy: Your email is used only for <span dir="ltr">UoonLiX</span> early access updates and is never shared or sold. Request removal anytime at <a href="mailto:hello@uoonlix.com" dir="ltr">hello@uoonlix.com</a>.
-          </p>
+          <div class="hero-report">
+            <div class="hero-report-row">
+              <span class="hero-report-key">
+                <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true">
+                  <line x1="2" y1="2" x2="12" y2="12" stroke="url(#uoonlix-x-grad)" stroke-width="2.8" stroke-linecap="square"></line>
+                  <line x1="12" y1="2" x2="2" y2="12" stroke="url(#uoonlix-x-grad)" stroke-width="2.8" stroke-linecap="square"></line>
+                </svg>
+                <span data-i18n="heroReportXKey">ה-X</span>
+              </span>
+              <span class="hero-report-val" data-i18n="heroReportXVal">מסך 2, שדה הטלפון</span>
+            </div>
+            <div class="hero-report-row">
+              <span class="hero-report-key" data-i18n="heroReportWhyKey">למה</span>
+              <span class="hero-report-val" data-i18n="heroReportWhyVal">לא כתוב מי יתקשר ולמה</span>
+            </div>
+            <div class="hero-report-row">
+              <span class="hero-report-key" data-i18n="heroReportTestKey">לבדוק</span>
+              <span class="hero-report-val" data-i18n="heroReportTestVal">שורה אחת מעל השדה: "רק לאימות החשבון"</span>
+            </div>
+          </div>
+
+          <a href="#case" class="hero-visual-jump">
+            <span data-i18n="heroVisualJump">נסו לזהות את ה-X בתיק המלא למטה (4 מסכים)</span>
+            <span class="hero-visual-jump-arrow" aria-hidden="true">&#8595;</span>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2.3 & 3. FULL-WIDTH NAVY INTERACTIVE CASE STUDY -->
+    <section id="case" class="case-band" aria-labelledby="case-heading">
+      <div class="container">
+        <div class="case-header">
+          <div class="case-title-group">
+            <h2 id="case-heading" class="case-title" dir="ltr">
+              <svg class="case-title-motif" width="38" height="16" viewBox="0 0 38 16" aria-hidden="true">
+                <path d="M2 8 C2 4.2, 6.5 4.2, 9 8 C11.5 11.8, 16 11.8, 16 8 C16 4.2, 11.5 4.2, 9 8 C6.5 11.8, 2 11.8, 2 8 Z" fill="none" stroke="#28B3D2" stroke-width="1.6"></path>
+                <line x1="16" y1="8" x2="29" y2="8" stroke="rgba(40,179,210,0.75)" stroke-width="1.6"></line>
+                <circle cx="33" cy="8" r="3" fill="#16388A" stroke="#28B3D2" stroke-width="1.6"></circle>
+              </svg>
+              <span>Where is the X?</span>
+            </h2>
+            <span class="case-disclosure" data-i18n="caseDisclosure">תיק מומצא להדגמה. גם המספרים שבו מומצאים.</span>
+          </div>
         </div>
-      </section>
 
-      <section class="value-section" aria-label="Core value">
-        <div class="value-grid">
-          <article class="value-card">
-            <div class="value-card-head">
-              <div class="value-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                  <circle cx="12" cy="12" r="8.25" stroke="#16388A" stroke-width="1.6"/>
-                  <circle cx="12" cy="12" r="2.75" fill="#28B3D2"/>
-                  <path d="M12 2V5M12 19V22M2 12H5M19 12H22" stroke="#16388A" stroke-width="1.5" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <span class="value-index" dir="ltr">01</span>
-            </div>
-            <h2 id="card-1-title" class="value-title">Clarity over noise</h2>
-            <p id="card-1-body" class="value-body">
-              Pinpoint the real point of friction instead of guessing through endless dashboards and opinions.
-            </p>
-          </article>
-
-          <article class="value-card">
-            <div class="value-card-head">
-              <div class="value-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                  <path d="M4.5 17.5L10.5 11.5L13.75 14.75L19.5 6.5" stroke="#16388A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-                  <path d="M15.25 6.5H19.5V10.75" stroke="#16388A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-                  <circle cx="19.5" cy="6.5" r="2.1" fill="#F65B20"/>
-                </svg>
-              </div>
-              <span class="value-index" dir="ltr">02</span>
-            </div>
-            <h2 id="card-2-title" class="value-title">One focused move</h2>
-            <p id="card-2-body" class="value-body">
-              Know the single change worth testing first, instead of rebuilding everything at once.
-            </p>
-          </article>
-
-          <article class="value-card">
-            <div class="value-card-head">
-              <div class="value-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                  <path d="M12 3.5L19 6.75V12.2C19 16.55 15.95 19.65 12 20.8C8.05 19.65 5 16.55 5 12.2V6.75L12 3.5Z" stroke="#16388A" stroke-width="1.6" stroke-linejoin="round"/>
-                  <path d="M9.1 12.1L11.05 14.05L15.1 9.95" stroke="#28B3D2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </div>
-              <span class="value-index" dir="ltr">03</span>
-            </div>
-            <h2 id="card-3-title" class="value-title">Know when not to intervene</h2>
-            <p id="card-3-body" class="value-body">
-              Get an honest answer when no change is needed, or when more signal should come first.
-            </p>
-          </article>
+        <div class="case-intro-row">
+          <p class="case-intro" data-i18n="caseIntro">לקוחה רוצה לקבוע פגישת ייעוץ. ארבעה מסכים, ובאחד מהם היא נעצרת. לחצו על המסך שבו לדעתכם זה קורה.</p>
+          <button type="button" class="case-skip-btn" id="case-skip-btn" data-i18n="caseSkip">להראות לי את ה-X</button>
         </div>
-      </section>
-    </main>
 
-    <footer class="site-footer">
-      <div class="footer-brand">
-        <img
-          src="assets/UoonLiX_logo_v2.svg"
-          alt="UoonLiX mark"
-          class="footer-logo"
-          width="44"
-          height="44"
-        >
-        <div class="footer-brand-text">
-          <span class="footer-brand-name" dir="ltr">UoonLiX</span>
-          <span class="footer-sep" aria-hidden="true">·</span>
-          <span class="footer-tagline" dir="ltr">Complex within. Simple for you.</span>
+        <!-- Continuous flowing Bezier turquoise path bar across the 4 screens (desktop) -->
+        <div class="case-path-bar" aria-hidden="true">
+          <svg class="case-path-svg" viewBox="0 0 1000 42" preserveAspectRatio="none">
+            <path id="path-seg-12" d="M 125,21 C 195,5 305,37 375,21" class="case-path-seg is-muted"></path>
+            <path id="path-seg-23" d="M 375,21 C 445,5 555,37 625,21" class="case-path-seg is-muted"></path>
+            <path id="path-seg-34" d="M 625,21 C 695,5 805,37 875,21" class="case-path-seg is-muted"></path>
+
+            <circle cx="125" cy="21" r="10" class="case-path-halo"></circle>
+            <circle cx="375" cy="21" r="10" class="case-path-halo"></circle>
+            <circle cx="625" cy="21" r="10" class="case-path-halo"></circle>
+            <circle cx="875" cy="21" r="10" class="case-path-halo"></circle>
+
+            <circle id="path-node-1" cx="125" cy="21" r="5.5" class="case-path-node is-muted"></circle>
+            <circle id="path-node-2" cx="375" cy="21" r="5.5" class="case-path-node is-muted"></circle>
+            <circle id="path-node-3" cx="625" cy="21" r="5.5" class="case-path-node is-muted"></circle>
+            <circle id="path-node-4" cx="875" cy="21" r="5.5" class="case-path-node is-muted"></circle>
+
+            <g id="path-x-group" class="case-path-x-group">
+              <circle cx="625" cy="21" r="15" fill="rgba(246,91,32,0.22)"></circle>
+              <circle cx="625" cy="21" r="11" fill="#0F2766"></circle>
+              <line x1="618.5" y1="14.5" x2="631.5" y2="27.5" stroke="url(#uoonlix-x-grad)" stroke-width="3.4" stroke-linecap="round"></line>
+              <line x1="631.5" y1="14.5" x2="618.5" y2="27.5" stroke="url(#uoonlix-x-grad)" stroke-width="3.4" stroke-linecap="round"></line>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Mobile-native 4-step tab switcher (shown < 820px, replaces sideways clipped scroll) -->
+        <div class="case-mobile-tabs" role="tablist" aria-label="בחירת מסך לצפייה" data-i18n-aria="mobTabsAria">
+          <button type="button" class="case-mob-tab is-active" role="tab" aria-selected="true" data-mob-tab="1">
+            <span class="case-mob-num">01</span>
+            <span class="case-mob-label" data-i18n="mobTab1">בחירת שירות</span>
+          </button>
+          <button type="button" class="case-mob-tab" role="tab" aria-selected="false" data-mob-tab="2">
+            <span class="case-mob-num">02</span>
+            <span class="case-mob-label" data-i18n="mobTab2">מועד</span>
+          </button>
+          <button type="button" class="case-mob-tab" role="tab" aria-selected="false" data-mob-tab="3">
+            <span class="case-mob-num">03</span>
+            <span class="case-mob-label" data-i18n="mobTab3">פרטים</span>
+            <span class="case-mob-x-dot" id="mob-tab-x-dot" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="case-mob-tab" role="tab" aria-selected="false" data-mob-tab="4">
+            <span class="case-mob-num">04</span>
+            <span class="case-mob-label" data-i18n="mobTab4">סיום</span>
+          </button>
+        </div>
+
+        <!-- 4 Real HTML Screens (zero form inputs inside Screen 3) -->
+        <div class="case-screens-track" role="group" aria-label="ארבעת מסכי התהליך" data-i18n-aria="caseScreensAria">
+          <!-- Screen 1 -->
+          <button type="button" class="case-screen-card is-mobile-active" data-screen="1" aria-pressed="false">
+            <div class="screen-topbar">
+              <span class="screen-step-num">01</span>
+              <span class="screen-step-label" data-i18n="s1Head">בחירת שירות</span>
+            </div>
+            <div class="screen-body">
+              <div class="mock-title" data-i18n="s1Title">פגישת ייעוץ</div>
+              <div class="mock-meta" data-i18n="s1Meta">45 דקות</div>
+              <div class="screen-no-mention-cue" data-mismatch="a" data-i18n="s1Cue">אין אזכור לכרטיס אשראי</div>
+              <div class="mock-cta" data-i18n="s1Btn">בחירת מועד</div>
+            </div>
+          </button>
+
+          <!-- Screen 2 -->
+          <button type="button" class="case-screen-card" data-screen="2" aria-pressed="false">
+            <div class="screen-topbar">
+              <span class="screen-step-num">02</span>
+              <span class="screen-step-label" data-i18n="s2Head">בחירת מועד</span>
+            </div>
+            <div class="screen-body">
+              <div class="mock-title" data-i18n="s2Title">בחרו יום ושעה</div>
+              <div class="mock-slot-box" data-i18n="s2Slot">יום שלישי, 10:30</div>
+              <div class="screen-no-mention-cue" data-mismatch="a" data-i18n="s2Cue">אין אזכור לכרטיס אשראי</div>
+              <div class="mock-cta" data-i18n="s2Btn">המשך</div>
+            </div>
+          </button>
+
+          <!-- Screen 3 -->
+          <button type="button" class="case-screen-card" data-screen="3" aria-pressed="false">
+            <div class="screen-topbar">
+              <span class="screen-step-num">03</span>
+              <span class="screen-step-label" data-i18n="s3Head">פרטים</span>
+            </div>
+            <div class="screen-body">
+              <div class="mock-field-group">
+                <span class="mock-field-label" data-i18n="s3NameLabel">שם</span>
+                <div class="mock-field-box" data-i18n="s3NameVal">דנה כהן</div>
+              </div>
+              <div class="mock-field-group">
+                <span class="mock-field-label" data-i18n="s3PhoneLabel">טלפון</span>
+                <div class="mock-field-box" dir="ltr">050-000-0000</div>
+              </div>
+
+              <!-- Reassurance line moved here from Screen 4 when Verdict = Intervene -->
+              <div class="reassurance-slot" id="s3-reassurance-slot" aria-live="polite">
+                <span class="reassurance-origin-tag" data-i18n="s3MovedTag">הוקדם ממסך 4</span>
+                <span data-i18n="s3MovedText">לא מחייבים עכשיו. ביטול ללא עלות עד 24 שעות לפני הפגישה</span>
+              </div>
+
+              <!-- Drawn card field ONLY (no input element!) -->
+              <div class="mock-card-block" data-mismatch="a b">
+                <span class="screen-x-mark" id="s3-x-mark" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 20 20">
+                    <line x1="3" y1="3" x2="17" y2="17" stroke="url(#uoonlix-x-grad)" stroke-width="3.6" stroke-linecap="square"></line>
+                    <line x1="17" y1="3" x2="3" y2="17" stroke="url(#uoonlix-x-grad)" stroke-width="3.6" stroke-linecap="square"></line>
+                  </svg>
+                </span>
+                <div class="mock-field-label" data-i18n="s3CardLabel">מספר כרטיס אשראי</div>
+                <div class="mock-card-digits" dir="ltr">•••• •••• •••• ••••</div>
+                <div class="mock-card-note" data-i18n="s3CardNote">נדרש כרטיס לשמירת התור</div>
+              </div>
+
+              <div class="mock-cta" data-mismatch="c" data-i18n="s3Btn">אישור</div>
+            </div>
+          </button>
+
+          <!-- Screen 4 -->
+          <button type="button" class="case-screen-card" data-screen="4" aria-pressed="false">
+            <div class="screen-topbar">
+              <span class="screen-step-num">04</span>
+              <span class="screen-step-label" data-i18n="s4Head">סיום</span>
+            </div>
+            <div class="screen-body">
+              <div class="mock-title" data-i18n="s4Title">התור נקבע.</div>
+              <div class="mock-done-note" id="s4-done-note" data-mismatch="c" data-i18n="s4Note">לא חויבתם. ביטול ללא עלות עד 24 שעות לפני הפגישה</div>
+              <div class="mock-done-status" data-i18n="s4Status">אישור נשלח למייל</div>
+            </div>
+          </button>
+        </div>
+
+        <!-- Mobile-native Guess + Prev/Next Controls (shown < 820px) -->
+        <div class="case-mobile-controls">
+          <button type="button" class="case-mob-guess-btn" id="case-mob-guess-btn">הלקוחה נתקעת כאן? בדקו מסך 01</button>
+          <div class="case-mob-stepper">
+            <button type="button" class="case-mob-nav-btn" id="case-mob-prev" data-i18n="mobPrev" disabled>הקודם</button>
+            <span class="case-mob-counter" id="case-mob-counter" dir="ltr">01 / 04</span>
+            <button type="button" class="case-mob-nav-btn" id="case-mob-next" data-i18n="mobNext">הבא</button>
+          </div>
+        </div>
+
+        <!-- Guess Feedback Live Region -->
+        <div id="guess-feedback" class="guess-feedback" role="status" aria-live="polite" hidden>
+          <div>
+            <span class="guess-screen-tag" id="guess-screen-tag"></span>
+            <span id="guess-feedback-text"></span>
+          </div>
+        </div>
+
+        <!-- 4-Layer Diagnostic Panel (opens once Screen 3 or "Show me the X" is clicked) -->
+        <div id="layers-panel" class="layers-panel" hidden>
+          <div class="layers-grid">
+            <!-- Layer 1: Mismatches -->
+            <div class="layer-col">
+              <div class="layer-heading">
+                <span class="layer-num">01</span>
+                <h3 class="layer-name" data-i18n="l1Name">גוונים</h3>
+              </div>
+              <p class="layer-hint" data-i18n="l1Hint">עברו עם העכבר או לחצו על ממצא כדי לסמן את המיקום המדויק במסכים למעלה.</p>
+              <ul class="mismatch-list">
+                <li>
+                  <button type="button" class="mismatch-btn" data-finding="a" aria-pressed="false">
+                    <span class="mismatch-loc" data-i18n="mALoc">א. מסכים 1 ו-3</span>
+                    <span class="mismatch-text" data-i18n="mAText">כרטיס אשראי נדרש במסך 3. במסכים 1 ו-2 אין לו שום אזכור.</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="mismatch-btn" data-finding="b" aria-pressed="false">
+                    <span class="mismatch-loc" data-i18n="mBLoc">ב. מסך 3</span>
+                    <span class="mismatch-text" data-i18n="mBText">ליד שדה הכרטיס לא כתוב אם מחייבים עכשיו, וכמה.</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="mismatch-btn" data-finding="c" aria-pressed="false">
+                    <span class="mismatch-loc" data-i18n="mCLoc">ג. מסכים 3 ו-4</span>
+                    <span class="mismatch-text" data-i18n="mCText">תנאי הביטול מופיעים רק במסך 4, אחרי הלחיצה על "אישור".</span>
+                  </button>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Layer 2: Mechanism -->
+            <div class="layer-col">
+              <div class="layer-heading">
+                <span class="layer-num">02</span>
+                <h3 class="layer-name" data-i18n="l2Name">מנגנון</h3>
+              </div>
+              <dl class="diag-dl">
+                <div class="diag-row">
+                  <dt data-i18n="l2SymptomKey">הסימפטום</dt>
+                  <dd data-i18n="l2SymptomVal">היא נעצרת ליד שדה הכרטיס.</dd>
+                </div>
+                <div class="diag-row">
+                  <dt data-i18n="l2TemptKey">ההסבר המפתה</dt>
+                  <dd data-i18n="l2TemptVal">"הטופס ארוך מדי". אבל יש בו רק שלושה שדות.</dd>
+                </div>
+                <div class="diag-row">
+                  <dt data-i18n="l2HypKey">ההשערה</dt>
+                  <dd data-i18n="l2HypVal">מבקשים ממנה להתחייב לפני שהיא יודעת למה. התשובה קיימת, אבל מופיעה מסך אחד מאוחר מדי.</dd>
+                </div>
+                <div class="diag-row">
+                  <dt data-i18n="l2DisproveKey">מה יפריך אותה</dt>
+                  <dd data-i18n="l2DisproveVal">אם גם כשהתנאים כתובים ליד השדה אנשים נעצרים באותו מקום, ההשערה שגויה.</dd>
+                </div>
+              </dl>
+            </div>
+
+            <!-- Layer 3: Conditions -->
+            <div class="layer-col">
+              <div class="layer-heading">
+                <span class="layer-num">03</span>
+                <h3 class="layer-name" data-i18n="l3Name">תנאים</h3>
+              </div>
+              <dl class="diag-dl">
+                <div class="diag-row">
+                  <dt data-i18n="l3EnablesKey">מאפשר</dt>
+                  <dd data-i18n="l3EnablesVal">השירות והמועד כבר נבחרו. הביטול באמת ללא עלות.</dd>
+                </div>
+                <div class="diag-row">
+                  <dt data-i18n="l3BlocksKey">חוסם</dt>
+                  <dd data-i18n="l3BlocksVal">אין תשובה ל"מחייבים אותי עכשיו?" ברגע שבו היא נשאלת.</dd>
+                </div>
+                <div class="diag-row">
+                  <dt data-i18n="l3UnknownKey">לא ידוע</dt>
+                  <dd data-i18n="l3UnknownVal">כמה נעצרות כאן בפועל, וכמה מהן קובעות בטלפון במקום.</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+          <!-- Layer 4: 3-Way Verdict Switcher -->
+          <div class="verdict-box">
+            <div class="verdict-top">
+              <div class="layer-heading" style="margin-bottom:0;border-bottom:0;padding-bottom:0;">
+                <span class="layer-num">04</span>
+                <h3 class="layer-name" data-i18n="l4Name">הכרעה</h3>
+              </div>
+              <p class="verdict-prompt" data-i18n="l4Prompt">אותם מסכים. מה אם הראיות היו אחרות?</p>
+            </div>
+
+            <div class="verdict-tabs" role="tablist" aria-label="בחירת הכרעה" data-i18n-aria="l4TabsAria">
+              <button type="button" role="tab" id="tab-intervene" class="verdict-tab" data-verdict="intervene" aria-selected="true" aria-controls="verdict-panel">
+                <span class="verdict-glyph" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16">
+                    <line x1="2.5" y1="2.5" x2="13.5" y2="13.5" stroke="url(#uoonlix-x-grad)" stroke-width="3" stroke-linecap="square"></line>
+                    <line x1="13.5" y1="2.5" x2="2.5" y2="13.5" stroke="url(#uoonlix-x-grad)" stroke-width="3" stroke-linecap="square"></line>
+                  </svg>
+                </span>
+                <span data-i18n="vInterveneLabel">להתערב</span>
+              </button>
+
+              <button type="button" role="tab" id="tab-leave" class="verdict-tab" data-verdict="leave" aria-selected="false" aria-controls="verdict-panel" tabindex="-1">
+                <span class="verdict-glyph" aria-hidden="true">
+                  <svg width="24" height="16" viewBox="0 0 24 16">
+                    <line x1="1" y1="8" x2="23" y2="8" stroke="#28B3D2" stroke-width="3" stroke-linecap="square"></line>
+                  </svg>
+                </span>
+                <span data-i18n="vLeaveLabel">לא להתערב</span>
+              </button>
+
+              <button type="button" role="tab" id="tab-insufficient" class="verdict-tab" data-verdict="insufficient" aria-selected="false" aria-controls="verdict-panel" tabindex="-1">
+                <span class="verdict-glyph" aria-hidden="true">
+                  <svg width="24" height="16" viewBox="0 0 24 16">
+                    <line x1="1" y1="8" x2="23" y2="8" stroke="#28B3D2" stroke-width="3" stroke-dasharray="5 4" stroke-linecap="square"></line>
+                  </svg>
+                </span>
+                <span data-i18n="vInsufficientLabel">אין מספיק ראיות</span>
+              </button>
+            </div>
+
+            <div id="verdict-panel" class="verdict-content" role="tabpanel" aria-labelledby="tab-intervene">
+              <div>
+                <p class="verdict-col-label" data-i18n="vEvidenceCol">הראיה הנוספת</p>
+                <p class="verdict-evidence-text" id="verdict-evidence"></p>
+              </div>
+              <div>
+                <p class="verdict-col-label" data-i18n="vReportCol">הדוח</p>
+                <p class="verdict-report-text" id="verdict-report"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Closing Bar below the case -->
+          <div class="case-footer-cta">
+            <p class="case-footer-text" data-i18n="caseClosingText">זה הדוח. עכשיו עם תהליך שלכם?</p>
+            <a href="pilot.html" class="btn btn-on-navy" data-i18n="caseClosingBtn">לשלוח תהליך לפיילוט</a>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="footer-meta">
-        <span class="footer-contact">
-          <span id="footer-contact-label">Questions?</span>
-          <a href="mailto:hello@uoonlix.com" class="footer-email" dir="ltr">hello@uoonlix.com</a>
-        </span>
-        <span class="footer-sep" aria-hidden="true">·</span>
-        <span class="footer-copy" dir="ltr">© UoonLiX</span>
+    <!-- 2.4 HOW IT WORKS (4 rows along ONE turquoise path line) -->
+    <section id="how-it-works" class="editorial-section" aria-labelledby="how-heading">
+      <div class="container">
+        <h2 id="how-heading" class="section-title" data-i18n="howTitle">ארבע שאלות, לפי הסדר. לא קופצים לפתרון.</h2>
+
+        <ol class="steps-rail">
+          <li class="step-row">
+            <div class="step-name">
+              <span class="step-idx">01</span>
+              <span data-i18n="how1Name">גוונים</span>
+            </div>
+            <p class="step-body" data-i18n-html="how1BodyHtml"><strong>מה רואים?</strong> רק פערים שמופיעים במסכים עצמם. לכל פער מצורף המקום המדויק שבו הוא נמצא.</p>
+          </li>
+
+          <li class="step-row">
+            <div class="step-name">
+              <span class="step-idx">02</span>
+              <span data-i18n="how2Name">מנגנון</span>
+            </div>
+            <p class="step-body" data-i18n-html="how2BodyHtml"><strong>למה זה עוצר?</strong> "הכפתור קטן" הוא סימפטום. אנחנו מחפשים מה חסר למשתמש ברגע ההחלטה, וכותבים את זה כהשערה.</p>
+          </li>
+
+          <li class="step-row">
+            <div class="step-name">
+              <span class="step-idx">03</span>
+              <span data-i18n="how3Name">תנאים</span>
+            </div>
+            <p class="step-body" data-i18n-html="how3BodyHtml"><strong>במה זה תלוי?</strong> מה עוזר להמשיך, מה חוסם, ומה עדיין לא ידוע.</p>
+          </li>
+
+          <li class="step-row">
+            <div class="step-name">
+              <span class="step-idx">04</span>
+              <span data-i18n="how4Name">הכרעה</span>
+            </div>
+            <p class="step-body" data-i18n-html="how4BodyHtml"><strong>אז מה עושים?</strong> שינוי אחד לבדיקה, לא לגעת, או אין מספיק ראיות.</p>
+          </li>
+        </ol>
       </div>
-    </footer>
-  </div>
+    </section>
+
+    <!-- 2.5 THREE POSSIBLE ANSWERS (Hairline ledger, zero icon cards) -->
+    <section class="editorial-section editorial-section-alt" aria-labelledby="answers-heading">
+      <div class="container">
+        <div class="section-motif-rail" aria-hidden="true">
+          <svg width="240" height="26" viewBox="0 0 240 26">
+            <path d="M0 13 C32 4, 58 22, 88 13" fill="none" stroke="rgba(40,179,210,0.5)" stroke-width="1.6"></path>
+            <circle cx="88" cy="13" r="3" fill="#FFFFFF" stroke="#28B3D2" stroke-width="1.6"></circle>
+            <path d="M104 13 C104 6.5, 113 6.5, 120 13 C127 19.5, 136 19.5, 136 13 C136 6.5, 127 6.5, 120 13 C113 19.5, 104 19.5, 104 13 Z" fill="none" stroke="#16388A" stroke-width="1.6"></path>
+            <circle cx="152" cy="13" r="3" fill="#FFFFFF" stroke="#28B3D2" stroke-width="1.6"></circle>
+            <path d="M152 13 C182 4, 208 22, 240 13" fill="none" stroke="rgba(40,179,210,0.5)" stroke-width="1.6"></path>
+          </svg>
+        </div>
+      </div>
+      <div class="container">
+        <h2 id="answers-heading" class="section-title" data-i18n="answersTitle">לא כל תהליך צריך תיקון.</h2>
+
+        <div class="answers-ledger">
+          <div class="answer-row">
+            <span class="answer-symbol" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20">
+                <line x1="3" y1="3" x2="17" y2="17" stroke="url(#uoonlix-x-grad)" stroke-width="3.4" stroke-linecap="square"></line>
+                <line x1="17" y1="3" x2="3" y2="17" stroke="url(#uoonlix-x-grad)" stroke-width="3.4" stroke-linecap="square"></line>
+              </svg>
+            </span>
+            <h3 class="answer-title" data-i18n="ans1Title">להתערב</h3>
+            <p class="answer-desc" data-i18n="ans1Desc">יש פער, יש סימן שהוא עוצר אנשים, ויש שינוי אחד שאפשר לבדוק.</p>
+          </div>
+
+          <div class="answer-row">
+            <span class="answer-symbol" aria-hidden="true">
+              <svg width="32" height="20" viewBox="0 0 32 20">
+                <line x1="2" y1="10" x2="30" y2="10" stroke="#28B3D2" stroke-width="3.4" stroke-linecap="square"></line>
+              </svg>
+            </span>
+            <h3 class="answer-title" data-i18n="ans2Title">לא להתערב</h3>
+            <p class="answer-desc" data-i18n="ans2Desc">יש פער, אבל אנשים עוברים אותו. משאירים כמו שזה.</p>
+          </div>
+
+          <div class="answer-row">
+            <span class="answer-symbol" aria-hidden="true">
+              <svg width="32" height="20" viewBox="0 0 32 20">
+                <line x1="2" y1="10" x2="30" y2="10" stroke="#28B3D2" stroke-width="3.4" stroke-dasharray="6 5" stroke-linecap="square"></line>
+              </svg>
+            </span>
+            <h3 class="answer-title" data-i18n="ans3Title">אין מספיק ראיות</h3>
+            <p class="answer-desc" data-i18n="ans3Desc">אי אפשר לדעת ממה שנשלח. כותבים בדיוק מה חסר, ולא מנחשים.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.6 TRANSITION TO PILOT + WAITLIST FALLBACK -->
+    <section id="pilot-cta" class="editorial-section" aria-labelledby="cta-heading">
+      <div class="container cta-split">
+        <div class="cta-pilot-box">
+          <h2 id="cta-heading" class="section-title" data-i18n="ctaTitle">יש לכם תהליך אחד שתקוע?</h2>
+          <p class="cta-lead" data-i18n="ctaLead">שלחו 3-5 צילומי מסך, משימה אחת, וסימן אחד שמשהו לא עובד.</p>
+          <a href="pilot.html" class="btn btn-primary" data-i18n="ctaBtn">לשלוח תהליך לפיילוט</a>
+          <p class="cta-privacy-note" data-i18n="unifiedPrivacy">החומרים וכתובת המייל משמשים להכנת הדוח ולמענה לפנייה בלבד ואינם נמסרים לצד שלישי. לפני השליחה השתמשו בנתוני דמה או טשטשו שמות, טלפונים ופרטים מזהים.</p>
+        </div>
+
+        <div class="waitlist-panel">
+          <p class="waitlist-intro" data-i18n="wlIntro">עוד לא? השאירו מייל ונעדכן כשנפתח לכולם.</p>
+
+          <form id="waitlist-form" class="form-stack" novalidate>
+            <div class="field-group">
+              <label for="wl-email" class="field-label" data-i18n="wlEmailLabel">כתובת אימייל</label>
+              <input id="wl-email" name="email" type="email" class="field-input" dir="ltr" autocomplete="email" placeholder="name@company.com" required>
+            </div>
+
+            <div class="field-group">
+              <label for="wl-note" class="field-label">
+                <span data-i18n="wlNoteLabel">איזה מוצר או תהליך מעניין אתכם לבדוק?</span>
+                <span class="field-req" data-i18n="optTag">(רשות)</span>
+              </label>
+              <input id="wl-note" name="note" type="text" class="field-input" data-i18n-placeholder="wlNotePlaceholder" placeholder="למשל: הרשמה, הזמנה, קביעת תור">
+            </div>
+
+            <!-- Hidden honeypot field preserved for Supabase API contract -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="wl-website">Website</label>
+              <input id="wl-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <p id="wl-error" class="form-error" role="alert" hidden></p>
+
+            <button type="submit" id="wl-submit" class="btn btn-secondary" data-i18n="wlSubmit">להירשם לעדכונים</button>
+            <p class="form-privacy" data-i18n="unifiedPrivacy">החומרים וכתובת המייל משמשים להכנת הדוח ולמענה לפנייה בלבד ואינם נמסרים לצד שלישי. לפני השליחה השתמשו בנתוני דמה או טשטשו שמות, טלפונים ופרטים מזהים.</p>
+          </form>
+
+          <div id="wl-confirm" class="form-confirm" role="status" aria-live="polite" hidden>
+            <h3 class="confirm-title" id="wl-confirm-title"></h3>
+            <p class="confirm-text" id="wl-confirm-detail"></p>
+            <button type="button" id="wl-confirm-reset" class="text-link-btn" data-i18n="wlReset">להשתמש בכתובת אחרת</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 2.7 FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-wrap">
+        <a href="#top" class="brand-link brand-link-footer" aria-label="UoonLiX">
+          <img src="assets/UoonLiX_swirl.svg" alt="" class="footer-swirl" width="38" height="36" aria-hidden="true">
+          <span class="brand-wordmark brand-wordmark-footer" dir="ltr"><span class="wm-uoon">Uoon</span><span class="wm-li">Li</span><span class="wm-x">X</span></span>
+        </a>
+        <div class="footer-brand" dir="ltr">Complex within. Simple for you.</div>
+      </div>
+      <div>
+        <span data-i18n="footerContactLabel">שאלה?</span>
+        <a href="mailto:hello@uoonlix.com" dir="ltr">hello@uoonlix.com</a>
+      </div>
+      <nav class="footer-links" aria-label="קישורי תחתית" data-i18n-aria="footerAria">
+        <a href="#case" data-i18n="navCase">תיק לדוגמה</a>
+        <a href="pilot.html" data-i18n="navPilot">פיילוט</a>
+        <a href="pilot.html#privacy" data-i18n="navPrivacy">פרטיות</a>
+      </nav>
+    </div>
+  </footer>
 
   <script src="app.js" defer></script>
 </body>
