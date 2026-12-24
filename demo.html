@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UoonLiX | דוח לדוגמה</title>
+  <meta name="description" content="דוח מלא לדוגמה של UoonLiX: ארבעה מסכים של מערכת לקביעת תורים, מה זיהינו, למה זה קורה, במה זה תלוי ומה כדאי לעשות.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="UoonLiX | דוח לדוגמה">
+  <meta property="og:description" content="ראו איך נראה אבחון מלא של UoonLiX למערכת לקביעת תורים.">
+  <meta property="og:image" content="assets/og-card.png">
+  <link rel="icon" type="image/svg+xml" href="assets/UoonLiX_swirl.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="demo">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="UoonLiX">
+        <img src="assets/UoonLiX_swirl.svg" alt="" class="brand-swirl" width="34" height="32" aria-hidden="true">
+        <span class="brand-wordmark" dir="ltr"><span class="wm-uoon">Uoon</span><span class="wm-li">Li</span><span class="wm-x">X</span></span>
+      </a>
+      <div class="header-actions">
+        <a href="index.html" class="header-link" data-i18n="navHome">דף הבית</a>
+        <a href="pilot.html" class="header-link header-link-accent" data-i18n="navRequestDiag">בקשת אבחון</a>
+        <button type="button" class="lang-toggle" data-lang-toggle aria-label="Switch language to English">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Intro -->
+    <section class="demo-hero">
+      <div class="container">
+        <div class="demo-hero-inner">
+          <p class="section-eyebrow" data-i18n="demoEyebrow">דוח לדוגמה · מערכת לקביעת תורים</p>
+          <h1 class="demo-title" data-i18n-html="demoTitleHtml">איך נראה אבחון מלא של <span dir="ltr" class="brand-inline">UoonLiX</span></h1>
+          <p class="demo-subtitle" data-i18n="demoSubtitle">לקוחה רוצה לקבוע פגישת ייעוץ. ארבעה מסכים, ובאחד מהם היא נעצרת. זו דוגמה להמחשה עם נתונים מומצאים.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Screen Flow Visual -->
+    <section class="demo-flow-section" aria-label="ארבעת מסכי הדוגמה" data-i18n-aria="demoScreensAria">
+      <div class="container">
+        <div class="demo-view-bar">
+          <div class="demo-view-toggle" role="tablist" aria-label="תצוגת המסכים">
+            <button type="button" class="demo-view-btn is-active" role="tab" aria-selected="true" data-view="original" data-i18n="dViewOriginal">המסכים המקוריים</button>
+            <button type="button" class="demo-view-btn" role="tab" aria-selected="false" data-view="proposed" data-i18n="dViewProposed">אחרי השינוי המוצע</button>
+          </div>
+          <p class="demo-flow-hint" data-i18n="demoFlowHint">לחצו על אחד הממצאים למטה כדי להדגיש את המסכים הרלוונטיים.</p>
+        </div>
+
+        <div class="flow-grid-4">
+          <!-- Screen 1 -->
+          <article class="demo-screen" data-screen="1">
+            <div class="ds-top">
+              <span class="ds-num" dir="ltr">01</span>
+            </div>
+            <h2 class="ds-head" data-i18n="dS1Head">בחירת שירות</h2>
+            <div class="ds-card-box">
+              <span class="ds-card-title" data-i18n="dS1Title">פגישת ייעוץ</span>
+              <span class="ds-card-meta" data-i18n="dS1Meta">45 דקות</span>
+            </div>
+            <p class="ds-note" data-i18n="dS1Cue">אין אזכור לכרטיס אשראי</p>
+            <div class="ds-btn" data-i18n="dS1Btn">בחירת מועד</div>
+          </article>
+
+          <!-- Screen 2 -->
+          <article class="demo-screen" data-screen="2">
+            <div class="ds-top">
+              <span class="ds-num" dir="ltr">02</span>
+            </div>
+            <h2 class="ds-head" data-i18n="dS2Head">בחירת מועד</h2>
+            <div class="ds-card-box">
+              <span class="ds-card-title" data-i18n="dS2Slot">יום שלישי, 10:30</span>
+              <span class="ds-card-meta" data-i18n="dS2Meta">פנוי להזמנה</span>
+            </div>
+            <p class="ds-note" data-i18n="dS2Cue">אין אזכור לכרטיס אשראי</p>
+            <div class="ds-btn" data-i18n="dS2Btn">המשך</div>
+          </article>
+
+          <!-- Screen 3 -->
+          <article class="demo-screen demo-screen--suspect" data-screen="3">
+            <div class="ds-top">
+              <span class="ds-num" dir="ltr">03</span>
+              <span class="ds-badge" data-i18n="exFocusBadge">נקודת העצירה</span>
+            </div>
+            <h2 class="ds-head" data-i18n="dS3Head">פרטים ותשלום</h2>
+            <div class="ds-field">
+              <span class="ds-field-label" data-i18n="dS3NameLabel">שם</span>
+              <div class="ds-field-box" data-i18n="dS3NameVal">דנה כהן</div>
+            </div>
+            <div id="demo-proposed-line" class="ds-proposed-line" hidden>
+              <span class="ds-proposed-tag" data-i18n="dS3MovedTag">+ תוספת מוצעת (הוקדם ממסך 4)</span>
+              <span data-i18n="dS3MovedText">לא מחייבים עכשיו. ביטול ללא עלות עד 24 שעות לפני הפגישה</span>
+            </div>
+            <div class="ds-field">
+              <span class="ds-field-label" data-i18n="dS3CardLabel">מספר כרטיס אשראי</span>
+              <div class="ds-field-box ds-field-box--highlight" dir="ltr">•••• •••• •••• 4242</div>
+            </div>
+            <p class="ds-note" data-i18n="dS3CardNote">נדרש כרטיס לשמירת התור</p>
+            <div class="ds-btn" data-i18n="dS3Btn">אישור</div>
+          </article>
+
+          <!-- Screen 4 -->
+          <article class="demo-screen" data-screen="4">
+            <div class="ds-top">
+              <span class="ds-num" dir="ltr">04</span>
+            </div>
+            <h2 class="ds-head" data-i18n="dS4Head">סיום</h2>
+            <div class="ds-card-box">
+              <span class="ds-card-title" data-i18n="dS4Title">התור נקבע.</span>
+              <span class="ds-card-meta" data-i18n="dS4Note">לא חויבתם. ביטול ללא עלות עד 24 שעות לפני הפגישה</span>
+            </div>
+            <div class="ds-status-pill" data-i18n="dS4Status">אישור נשלח למייל</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full 4-Layer Report in Customer Language -->
+    <section class="demo-report-section">
+      <div class="container">
+        <div class="report-layers">
+          <!-- Layer 1: מה זיהינו -->
+          <section class="report-layer" aria-labelledby="layer-1-title">
+            <div class="layer-header">
+              <span class="layer-num" dir="ltr">01</span>
+              <h2 id="layer-1-title" class="layer-title" data-i18n="dL1Title">מה זיהינו</h2>
+            </div>
+            <p class="layer-intro" data-i18n="dL1Intro">רק עובדות שרואים במסכים עצמם. לחצו על ממצא כדי לסמן אותו למעלה.</p>
+
+            <div class="findings-list">
+              <button type="button" class="finding-btn" data-highlight-screens="1,3">
+                <span class="finding-loc" data-i18n="dF1Loc">מסכים 1 ו-3</span>
+                <span class="finding-text" data-i18n="dF1Text">כרטיס אשראי נדרש במסך 3. במסכים 1 ו-2 אין לו שום אזכור.</span>
+              </button>
+              <button type="button" class="finding-btn" data-highlight-screens="3">
+                <span class="finding-loc" data-i18n="dF2Loc">מסך 3</span>
+                <span class="finding-text" data-i18n="dF2Text">ליד שדה הכרטיס לא כתוב אם מחייבים עכשיו, וכמה.</span>
+              </button>
+              <button type="button" class="finding-btn" data-highlight-screens="3,4">
+                <span class="finding-loc" data-i18n="dF3Loc">מסכים 3 ו-4</span>
+                <span class="finding-text" data-i18n="dF3Text">תנאי הביטול מופיעים רק במסך 4, אחרי הלחיצה על "אישור".</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Layer 2: למה זה קורה -->
+          <section class="report-layer" aria-labelledby="layer-2-title">
+            <div class="layer-header">
+              <span class="layer-num" dir="ltr">02</span>
+              <h2 id="layer-2-title" class="layer-title" data-i18n="dL2Title">למה זה קורה</h2>
+            </div>
+
+            <div class="kv-list">
+              <div class="kv-row">
+                <div class="kv-key" data-i18n="dL2K1">איפה המשתמש נעצר</div>
+                <div class="kv-val" data-i18n="dL2V1">הלקוחה נעצרת ליד שדה כרטיס האשראי.</div>
+              </div>
+              <div class="kv-row">
+                <div class="kv-key" data-i18n="dL2K2">ההסבר המפתה</div>
+                <div class="kv-val" data-i18n="dL2V2">"הטופס ארוך מדי". אבל יש בו רק שלושה שדות.</div>
+              </div>
+              <div class="kv-row">
+                <div class="kv-key" data-i18n="dL2K3">ההשערה</div>
+                <div class="kv-val" data-i18n="dL2V3">מבקשים ממנה להתחייב לפני שהיא יודעת אם תחויב עכשיו. התשובה כבר קיימת, אבל מופיעה מסך אחד מאוחר מדי.</div>
+              </div>
+              <div class="kv-row">
+                <div class="kv-key" data-i18n="dL2K4">איך נדע אם טעינו</div>
+                <div class="kv-val" data-i18n="dL2V4">אם גם כשהתנאים כתובים ליד השדה אנשים ממשיכים להיעצר באותו מקום, ההשערה שגויה.</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Layer 3: במה זה תלוי -->
+          <section class="report-layer" aria-labelledby="layer-3-title">
+            <div class="layer-header">
+              <span class="layer-num" dir="ltr">03</span>
+              <h2 id="layer-3-title" class="layer-title" data-i18n="dL3Title">במה זה תלוי</h2>
+            </div>
+
+            <div class="kv-list">
+              <div class="kv-row">
+                <div class="kv-key" data-i18n="dL3K1">מה עובד לטובת התהליך</div>
+                <div class="kv-val" data-i18n="dL3V1">השירות והמועד כבר נבחרו. הביטול באמת ללא עלות.</div>
+              </div>
+              <div class="kv-row">
+                <div class="kv-key" data-i18n="dL3K2">מה חוסם</div>
+                <div class="kv-val" data-i18n="dL3V2">אין תשובה לשאלה "מחייבים אותי עכשיו?" ברגע שבו היא עולה.</div>
+              </div>
+              <div class="kv-row">
+                <div class="kv-key" data-i18n="dL3K3">מה עדיין לא ידוע</div>
+                <div class="kv-val" data-i18n="dL3V3">כמה לקוחות נעצרות כאן בפועל, וכמה מהן קובעות בטלפון במקום.</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Layer 4: מה כדאי לעשות -->
+          <section class="report-layer" aria-labelledby="layer-4-title">
+            <div class="layer-header">
+              <span class="layer-num" dir="ltr">04</span>
+              <h2 id="layer-4-title" class="layer-title" data-i18n="dL4Title">מה כדאי לעשות</h2>
+            </div>
+            <p class="layer-intro" data-i18n="dL4Intro">אותם ארבעה מסכים. ההמלצה משתנה לפי מה שקורה אצלכם בפועל:</p>
+
+            <div class="verdict-tabs" role="tablist" aria-label="בחירת תוצאה אפשרית" data-i18n-aria="dVerdictTabsAria">
+              <button type="button" class="verdict-tab" role="tab" aria-selected="true" data-verdict="change" data-i18n="dTabChange">יש שינוי שכדאי לבדוק</button>
+              <button type="button" class="verdict-tab" role="tab" aria-selected="false" data-verdict="leave" data-i18n="dTabLeave">עדיף להשאיר את המצב כפי שהוא</button>
+              <button type="button" class="verdict-tab" role="tab" aria-selected="false" data-verdict="missing" data-i18n="dTabMissing">חסר מידע כדי לקבל החלטה</button>
+            </div>
+
+            <div class="verdict-panel" role="tabpanel" aria-live="polite">
+              <div class="verdict-col">
+                <span class="verdict-col-label" data-i18n="dEvidenceLabel">מה רואים בנתונים</span>
+                <p id="verdict-evidence" class="verdict-col-text"></p>
+              </div>
+              <div class="verdict-col">
+                <span class="verdict-col-label" data-i18n="dRecommendLabel">ההמלצה שלנו</span>
+                <p id="verdict-report" class="verdict-col-text"></p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="section-closing">
+      <div class="container">
+        <div class="closing-inner">
+          <h2 class="closing-title" data-i18n="demoClosingTitle">רוצים אבחון ממוקד כזה גם לתהליך שלכם?</h2>
+          <a href="pilot.html" class="btn-primary" data-i18n="heroCta">שלחו צילומי מסך לבדיקה</a>
+          <p class="closing-caption" data-i18n="closingCaption">3-5 צילומי מסך ותיאור קצר. ללא גישה למערכת.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <a href="index.html" class="brand-link brand-link-sm" aria-label="UoonLiX">
+          <img src="assets/UoonLiX_swirl.svg" alt="" class="brand-swirl" width="26" height="24" aria-hidden="true">
+          <span class="brand-wordmark" dir="ltr"><span class="wm-uoon">Uoon</span><span class="wm-li">Li</span><span class="wm-x">X</span></span>
+        </a>
+        <div class="footer-tagline" dir="ltr">
+          <span>Complex within. Simple for you.</span>
+          <span class="footer-whisper">· Where is the X?</span>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="קישורי תחתית" data-i18n-aria="footerAria">
+        <a href="index.html" data-i18n="navHome">דף הבית</a>
+        <a href="pilot.html" data-i18n="navRequestDiag">בקשת אבחון</a>
+        <a href="mailto:hello@uoonlix.com" dir="ltr">hello@uoonlix.com</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

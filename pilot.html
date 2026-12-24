@@ -3,278 +3,178 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UoonLiX | שליחת תהליך לפיילוט</title>
-  <meta name="description" content="UoonLiX: שלחו לנו תהליך אחד שתקוע (3-5 צילומי מסך, משימה אחת וסימן אחד) וקבלו דוח קצר ומדויק. בלי גישה למייל, לנתונים או לקוד.">
-  <link rel="canonical" href="https://uoonlix.com/pilot.html">
+  <title>UoonLiX | בקשת אבחון</title>
+  <meta name="description" content="שלחו 3-5 צילומי מסך ותיאור קצר וקבלו אבחון ממוקד למייל תוך 48 שעות. ללא צורך בגישה למערכת שלכם.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://uoonlix.com/pilot.html">
-  <meta property="og:title" content="UoonLiX | שלחו לנו תהליך אחד שתקוע">
-  <meta property="og:description" content="3-5 צילומי מסך, משימה אחת וסימן אחד שמשהו תקוע. דוח קצר בלי גישה למייל, לנתונים או לקוד.">
-  <meta property="og:image" content="https://uoonlix.com/assets/og-card.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="UoonLiX | Send us one flow that is stuck">
-  <meta name="twitter:description" content="Get a short diagnosis of the suspected sticking point and the one change worth testing.">
-  <meta name="twitter:image" content="https://uoonlix.com/assets/og-card.png">
+  <meta property="og:title" content="UoonLiX | בקשת אבחון">
+  <meta property="og:description" content="כמה צילומי מסך ותיאור קצר. זה כל מה שאנחנו צריכים.">
+  <meta property="og:image" content="assets/og-card.png">
   <link rel="icon" type="image/svg+xml" href="assets/UoonLiX_swirl.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body id="top" data-page="pilot">
-  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
-    <defs>
-      <linearGradient id="uoonlix-x-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#FFA528"></stop>
-        <stop offset="48%" stop-color="#F65B20"></stop>
-        <stop offset="100%" stop-color="#E12319"></stop>
-      </linearGradient>
-    </defs>
-  </svg>
-  <!-- Minimal header per spec 4: no navigation bar, only logo and language toggle -->
+<body data-page="pilot">
   <header class="site-header">
     <div class="container header-inner">
-      <a href="./" class="brand-link" aria-label="UoonLiX">
-        <img src="assets/UoonLiX_swirl.svg" alt="" class="brand-swirl" width="50" height="48" aria-hidden="true">
+      <a href="index.html" class="brand-link" aria-label="UoonLiX">
+        <img src="assets/UoonLiX_swirl.svg" alt="" class="brand-swirl" width="34" height="32" aria-hidden="true">
         <span class="brand-wordmark" dir="ltr"><span class="wm-uoon">Uoon</span><span class="wm-li">Li</span><span class="wm-x">X</span></span>
       </a>
-
       <div class="header-actions">
+        <a href="index.html" class="header-link" data-i18n="backHome">חזרה לדף הבית</a>
         <button type="button" class="lang-toggle" data-lang-toggle aria-label="Switch language to English">EN</button>
       </div>
     </div>
   </header>
 
-  <main class="page-spine">
-    <!-- 4.1 OPENING + 4.4 PILOT FORM (Form visible above the fold on desktop) -->
-    <section class="pilot-hero" aria-labelledby="pilot-heading">
-      <svg class="hero-ambient-flow" viewBox="0 0 1440 420" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M-40 310 C 210 210, 420 385, 680 230 C 900 98, 1130 290, 1480 140" fill="none" stroke="rgba(40,179,210,0.16)" stroke-width="2"></path>
-        <path d="M-40 355 C 260 250, 490 420, 760 270 C 980 148, 1190 320, 1480 190" fill="none" stroke="rgba(22,56,138,0.08)" stroke-width="1.5"></path>
-      </svg>
-      <div class="container pilot-hero-grid">
-        <div class="pilot-intro">
-          <div class="hero-meta-bar">
-            <a href="index.html#case" class="hero-x-anchor" dir="ltr">
-              <svg class="hero-x-anchor-icon" width="44" height="16" viewBox="0 0 44 16" aria-hidden="true">
-                <path d="M2 8 C2 4.5, 6 4.5, 8.5 8 C11 11.5, 15 11.5, 15 8 C15 4.5, 11 4.5, 8.5 8 C6 11.5, 2 11.5, 2 8 Z" fill="none" stroke="#16388A" stroke-width="1.5"></path>
-                <line x1="15" y1="8" x2="32" y2="8" stroke="#28B3D2" stroke-width="1.6"></line>
-                <circle cx="24" cy="8" r="2.2" fill="#FFFFFF" stroke="#28B3D2" stroke-width="1.5"></circle>
-                <line x1="34" y1="4.5" x2="41" y2="11.5" stroke="url(#uoonlix-x-grad)" stroke-width="2.2" stroke-linecap="square"></line>
-                <line x1="41" y1="4.5" x2="34" y2="11.5" stroke="url(#uoonlix-x-grad)" stroke-width="2.2" stroke-linecap="square"></line>
-              </svg>
-              <span>Where is the X?</span>
-            </a>
-            <span class="tagline-line" dir="ltr">Complex within. Simple for you.</span>
-          </div>
-          <h1 id="pilot-heading" class="pilot-title" data-i18n="pHeroTitle">שלחו לנו תהליך אחד שתקוע.</h1>
-          <p class="pilot-lead" data-i18n="pHeroLead">תקבלו דוח קצר: איפה הנקודה החשודה, למה היא כנראה עוצרת אנשים, ומה השינוי האחד ששווה לבדוק. או תשובה כנה שלא צריך לגעת בכלום.</p>
-          <p class="pilot-audience" data-i18n="pHeroAudience">אבחון ממוקד בלי אינטגרציה, על בסיס ראיות ולא ניחושים. לבעלי אתרים, מוצרים ועסקים שיש להם תהליך שאנשים מתחילים ולא מסיימים.</p>
+  <main class="pilot-main">
+    <div class="container">
+      <div class="pilot-wrap">
+        <div class="pilot-card">
+          <h1 class="pilot-title" data-i18n="pilotTitle">בואו נבדוק איפה המשתמשים שלכם נתקעים.</h1>
+          <p class="pilot-subtitle" data-i18n="pilotSubtitle">כמה צילומי מסך ותיאור קצר. זה כל מה שאנחנו צריכים.</p>
 
-          <div class="pilot-mobile-cta">
-            <a href="#pilot-form" class="btn btn-primary" data-i18n="pHeroBtn">לשלוח תהליך</a>
-          </div>
+          <div class="pilot-divider" aria-hidden="true"></div>
 
-          <div>
-            <a href="index.html#case" class="pilot-sample-link" data-i18n="pSeeSample">לראות דוח לדוגמה</a>
-          </div>
-        </div>
-
-        <div id="pilot-form-wrap" class="pilot-form-card">
-          <div class="pilot-steps-bar" aria-label="איך השליחה עובדת" data-i18n-aria="pStepsAria">
-            <div class="pilot-step-item is-active">
-              <span class="pilot-step-num">01</span>
-              <div class="pilot-step-copy">
-                <strong data-i18n="pStep1Title">כאן בטופס</strong>
-                <span data-i18n="pStep1Desc">פרטי התהליך, המשימה והסימן שמשהו תקוע.</span>
-              </div>
-            </div>
-            <div class="pilot-step-connector" aria-hidden="true"></div>
-            <div class="pilot-step-item">
-              <span class="pilot-step-num">02</span>
-              <div class="pilot-step-copy">
-                <strong data-i18n="pStep2Title">במייל חוזר</strong>
-                <span data-i18n-html="pStep2DescHtml">שליחת 3-5 צילומי המסך (או ישירות ל-<bdi dir="ltr">hello@uoonlix.com</bdi>).</span>
-              </div>
-            </div>
-          </div>
-
-          <form id="pilot-form" class="form-stack" novalidate>
-            <div class="field-group">
-              <label for="pilot-email" class="field-label">
-                <span data-i18n="pEmailLabel">לאן לשלוח את הדוח?</span>
-                <span class="field-req" data-i18n="reqTag">(חובה)</span>
-              </label>
-              <input id="pilot-email" name="email" type="email" class="field-input" dir="ltr" autocomplete="email" placeholder="name@company.com" required>
-            </div>
-
-            <div class="field-group">
-              <label for="pilot-task" class="field-label">
-                <span data-i18n="pTaskLabel">מה המשתמש מנסה לעשות?</span>
-                <span class="field-req" data-i18n="reqTag">(חובה)</span>
-              </label>
-              <textarea id="pilot-task" name="task" class="field-textarea" rows="2" data-i18n-placeholder="pTaskPlaceholder" placeholder="למשל: לקוחה חדשה קובעת תור" required></textarea>
-            </div>
-
-            <div class="field-group">
-              <label for="pilot-signal" class="field-label">
-                <span data-i18n="pSignalLabel">מה גורם לכם לחשוב שזה תקוע?</span>
-                <span class="field-req" data-i18n="optTag">(רשות)</span>
-              </label>
-              <textarea id="pilot-signal" name="signal" class="field-textarea" rows="2" data-i18n-placeholder="pSignalPlaceholder" placeholder="למשל: מתקשרים לשאול אם חויבו"></textarea>
-            </div>
-
-            <div class="field-group">
-              <label for="pilot-link" class="field-label">
-                <span data-i18n="pLinkLabel">קישור לתהליך, אם הוא פתוח לכולם</span>
-                <span class="field-req" data-i18n="optTag">(רשות)</span>
-              </label>
-              <input id="pilot-link" name="flow_url" type="url" class="field-input" dir="ltr" placeholder="https://...">
-            </div>
-
-            <!-- Hidden honeypot input preserved strictly as bot trap (never bound to the flow link) -->
+          <form id="pilot-form" class="pilot-form" novalidate>
             <div class="hp-field" aria-hidden="true">
               <label for="pilot-website">Website</label>
               <input id="pilot-website" name="website" type="text" tabindex="-1" autocomplete="off">
             </div>
 
+            <div class="field-group">
+              <label class="field-label" for="pilot-goal" data-i18n="fGoalLabel">מה המשתמש מנסה לעשות?</label>
+              <input
+                id="pilot-goal"
+                name="goal"
+                type="text"
+                class="field-input"
+                required
+                placeholder="לדוגמה: לקבוע תור באתר"
+                data-i18n-placeholder="fGoalPlaceholder"
+              >
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="pilot-signal" data-i18n="fSignalLabel">מה גורם לכם לחשוב שיש בעיה?</label>
+              <textarea
+                id="pilot-signal"
+                name="stuck_signal"
+                class="field-textarea"
+                rows="3"
+                required
+                placeholder="לדוגמה: לקוחות מתחילים להזמין ולא מסיימים"
+                data-i18n-placeholder="fSignalPlaceholder"
+              ></textarea>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="pilot-files" data-i18n="fFilesLabel">צרפו 3-5 צילומי מסך לפי הסדר</label>
+              <div id="pilot-dropzone" class="dropzone" role="button" tabindex="0" aria-describedby="dropzone-caption">
+                <input
+                  id="pilot-files"
+                  name="screenshots"
+                  type="file"
+                  accept="image/png,image/jpeg,image/webp"
+                  multiple
+                  class="sr-only"
+                >
+                <span class="dropzone-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 16V7"/>
+                    <path d="m8.5 10.5 3.5-3.5 3.5 3.5"/>
+                    <path d="M20 16.5a4.2 4.2 0 0 0-3.2-4.1 5.5 5.5 0 0 0-10.5 1.2A3.8 3.8 0 0 0 7 21h10a3.5 3.5 0 0 0 3-4.5Z"/>
+                  </svg>
+                </span>
+                <span class="dropzone-action" data-i18n="fDropAction">בחירת קבצים או גרירה לכאן</span>
+                <span id="dropzone-caption" class="dropzone-caption" data-i18n="fDropCaption">ללא פרטים אישיים של לקוחות · PNG, JPG או WebP · עד 5 קבצים (עד 8MB לקובץ)</span>
+              </div>
+              <ul id="pilot-file-list" class="file-list" aria-live="polite"></ul>
+              <p id="pilot-file-note" class="upload-note" hidden></p>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="pilot-email" data-i18n="fEmailLabel">לאיזו כתובת מייל לשלוח את האבחון?</label>
+              <input
+                id="pilot-email"
+                name="email"
+                type="email"
+                dir="ltr"
+                class="field-input field-email"
+                required
+                autocomplete="email"
+                placeholder="name@company.com"
+              >
+            </div>
+
+            <p class="pilot-info-line" data-i18n="pilotInfoLine">במסגרת הפיילוט: ללא עלות · האבחון מגיע תוך 48 שעות · הצילומים משמשים לאבחון בלבד.</p>
+
             <p id="pilot-error" class="form-error" role="alert" hidden></p>
 
-            <p class="pilot-submit-note" data-i18n-html="pSubmitStepNoteHtml">שלב 1 (כאן בטופס): פרטי התהליך, המשימה והסימן שמשהו תקוע. שלב 2 (במייל חוזר או ישירות ל-<bdi dir="ltr">hello@uoonlix.com</bdi>): שליחת 3-5 צילומי המסך.</p>
-            <button type="submit" id="pilot-submit" class="btn btn-primary" data-i18n="pSubmitBtn">לשלוח תהליך</button>
-            <p class="form-privacy" data-i18n="unifiedPrivacy">החומרים וכתובת המייל משמשים להכנת הדוח ולמענה לפנייה בלבד ואינם נמסרים לצד שלישי. לפני השליחה השתמשו בנתוני דמה או טשטשו שמות, טלפונים ופרטים מזהים.</p>
+            <button id="pilot-submit" type="submit" class="btn-primary btn-full" data-i18n="fSubmitBtn">שלחו לבדיקה</button>
+
+            <p class="pilot-btn-caption" data-i18n="fSubmitCaption">אין צורך לתת לנו גישה למערכת שלכם.</p>
           </form>
 
-          <div id="pilot-confirm" class="form-confirm" role="status" aria-live="polite" hidden>
-            <h2 class="confirm-title" data-i18n="pSuccessTitle">קיבלנו. נשאר צעד אחד.</h2>
-            <p class="confirm-text" data-i18n-html="pSuccessTextHtml">עכשיו עוברים לשלב 2: שלחו 3-5 צילומי מסך מאותה כתובת מייל ל-<bdi dir="ltr">hello@uoonlix.com</bdi> (בנתוני דמה או בטשטוש פרטים מזהים).</p>
+          <div id="pilot-confirm" class="pilot-confirm" hidden aria-live="polite">
+            <span class="confirm-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="m8.8 12.2 2.2 2.2 4.4-4.6"/>
+              </svg>
+            </span>
+            <h2 class="confirm-title" data-i18n="confirmTitle">הבקשה נשלחה.</h2>
+            <p id="pilot-confirm-body" class="confirm-body" data-i18n="confirmBody">קיבלנו את המסכים והפרטים. האבחון יישלח אליכם למייל תוך 48 שעות.</p>
+            <p id="pilot-confirm-files" class="pilot-btn-caption" hidden></p>
+            <p class="pilot-btn-caption" data-i18n-html="confirmExtraHtml">אם תרצו להוסיף עוד צילומי מסך בהמשך, אפשר לשלוח לכתובת <a href="mailto:hello@uoonlix.com" class="text-link" dir="ltr">hello@uoonlix.com</a>.</p>
             <div class="confirm-actions">
-              <a id="pilot-mailto-btn" href="mailto:hello@uoonlix.com" class="btn btn-primary" data-i18n="pSuccessBtn">לפתוח מייל מוכן</a>
-              <button type="button" id="pilot-confirm-reset" class="text-link-btn" data-i18n="pSuccessReset">לשלוח תהליך נוסף</button>
+              <a href="index.html" class="text-link" data-i18n="backHome">חזרה לדף הבית</a>
+              <button id="pilot-reset" type="button" class="btn-link-reset" data-i18n="confirmAnother">שליחת בקשה נוספת</button>
             </div>
           </div>
         </div>
+
+        <section class="trust-qa" aria-label="שאלות קצרות" data-i18n-aria="qaAria">
+          <div class="trust-qa-item">
+            <h2 class="trust-qa-q" data-i18n="qa1Q">צריך לתת גישה למערכת או לקוד?</h2>
+            <p class="trust-qa-a" data-i18n="qa1A">לא. כמה צילומי מסך ותיאור קצר הם כל מה שנדרש כדי להתחיל.</p>
+          </div>
+          <div class="trust-qa-item">
+            <h2 class="trust-qa-q" data-i18n="qa2Q">מה קורה עם צילומי המסך שנשלחים?</h2>
+            <p class="trust-qa-a" data-i18n="qa2A">הצילומים נשמרים לצורך הכנת האבחון בלבד ואינם נמסרים לצד שלישי. מומלץ להסתיר שמות או פרטים אישיים של לקוחות.</p>
+          </div>
+          <div class="trust-qa-item">
+            <h2 class="trust-qa-q" data-i18n="qa3Q">מה מקבלים בתשובה?</h2>
+            <p class="trust-qa-a" data-i18n="qa3A">דוח קצר וברור למייל תוך 48 שעות: איפה המשתמשים נעצרים, למה זה קורה, ומה הדבר האחד ששווה לבדוק.</p>
+          </div>
+        </section>
       </div>
-    </section>
-
-    <!-- 4.2 WHAT YOU SEND -> WHAT YOU GET (Two columns connected by turquoise path line) -->
-    <section class="editorial-section editorial-section-alt" aria-labelledby="exchange-heading">
-      <div class="container">
-        <h2 id="exchange-heading" class="section-title" data-i18n="pExchangeTitle">מה שולחים, מה מקבלים.</h2>
-
-        <div class="exchange-grid">
-          <div class="exchange-col">
-            <h3 class="exchange-heading" data-i18n="pSendHead">מה שולחים</h3>
-            <ol class="exchange-list">
-              <li>
-                <span class="exchange-num">01</span>
-                <span data-i18n="pSend1">3-5 צילומי מסך, לפי הסדר</span>
-              </li>
-              <li>
-                <span class="exchange-num">02</span>
-                <span data-i18n="pSend2">משימה אחת. למשל: "לקוחה חדשה קובעת תור"</span>
-              </li>
-              <li>
-                <span class="exchange-num">03</span>
-                <span data-i18n="pSend3">סימן אחד שמשהו תקוע. למשל: "מתקשרים לשאול אם חויבו"</span>
-              </li>
-            </ol>
-          </div>
-
-          <div class="exchange-bridge" aria-hidden="true">
-            <svg class="exchange-bridge-svg" viewBox="0 0 76 36">
-              <circle cx="6" cy="18" r="3" fill="#FFFFFF" stroke="#16388A" stroke-width="1.6"></circle>
-              <line x1="9" y1="18" x2="21" y2="18" stroke="#28B3D2" stroke-width="2"></line>
-              <path d="M21 18 C21 12.5, 27 12.5, 30.5 18 C34 23.5, 40 23.5, 40 18 C40 12.5, 34 12.5, 30.5 18 C27 23.5, 21 23.5, 21 18 Z" fill="none" stroke="#16388A" stroke-width="1.6"></path>
-              <line x1="40" y1="18" x2="66" y2="18" stroke="#28B3D2" stroke-width="2.2"></line>
-              <polyline points="59,11 68,18 59,25" fill="none" stroke="#28B3D2" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"></polyline>
-            </svg>
-          </div>
-
-          <div class="exchange-col">
-            <h3 class="exchange-heading" data-i18n="pGetHead">מה מקבלים</h3>
-            <ol class="exchange-list">
-              <li>
-                <span class="exchange-num">01</span>
-                <span data-i18n="pGet1">הפערים שרואים במסכים, עם מיקום מדויק</span>
-              </li>
-              <li>
-                <span class="exchange-num">02</span>
-                <span data-i18n="pGet2">השערה אחת: למה זה עוצר, ומה יפריך אותה</span>
-              </li>
-              <li>
-                <span class="exchange-num">03</span>
-                <span data-i18n="pGet3">מה עוזר, מה חוסם ומה עוד לא ידוע</span>
-              </li>
-              <li>
-                <span class="exchange-num">04</span>
-                <span data-i18n="pGet4">הכרעה: שינוי אחד לבדיקה, לא לגעת, או אין מספיק ראיות</span>
-              </li>
-            </ol>
-          </div>
-        </div>
-
-        <div class="exchange-footer">
-          <a href="index.html#case" class="pilot-sample-link" data-i18n="pSeeSample">לראות דוח לדוגמה</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4.3 PRIVACY & TRUST -->
-    <section id="privacy" class="editorial-section" aria-labelledby="privacy-heading">
-      <div class="container">
-        <h2 id="privacy-heading" class="section-title" data-i18n="pPrivacyTitle">פרטיות ואמון.</h2>
-
-        <div class="qa-ledger">
-          <div class="qa-row">
-            <h3 class="qa-q" data-i18n="qa1Q">למה תצטרכו גישה?</h3>
-            <p class="qa-a" data-i18n="qa1A">לכלום. לא למייל, לא לבסיס הנתונים ולא לקוד. רק צילומי המסך והתיאור שתשלחו.</p>
-          </div>
-
-          <div class="qa-row">
-            <h3 class="qa-q" data-i18n="qa2Q">ומה עם פרטים של לקוחות?</h3>
-            <p class="qa-a" data-i18n="qa2A">לפני השליחה השתמשו בנתוני דמה או טשטשו שמות, טלפונים ופרטים מזהים.</p>
-          </div>
-
-          <div class="qa-row">
-            <h3 class="qa-q" data-i18n="qa3Q">מה תעשו עם הצילומים?</h3>
-            <p class="qa-a" data-i18n="unifiedPrivacy">החומרים וכתובת המייל משמשים להכנת הדוח ולמענה לפנייה בלבד ואינם נמסרים לצד שלישי. לפני השליחה השתמשו בנתוני דמה או טשטשו שמות, טלפונים ופרטים מזהים.</p>
-          </div>
-
-          <div class="qa-row">
-            <h3 class="qa-q" data-i18n="qa4Q">ואם אין לי סימן שמשהו תקוע?</h3>
-            <p class="qa-a" data-i18n="qa4A">אפשר לשלוח. סביר שהתשובה תהיה "אין מספיק ראיות", עם פירוט של מה כדאי לבדוק קודם.</p>
-          </div>
-
-          <div class="qa-row">
-            <h3 class="qa-q" data-i18n="qa5Q">אתם מבטיחים שיפור?</h3>
-            <p class="qa-a" data-i18n="qa5A">לא. אנחנו נותנים השערה מנומקת ודרך לבדוק אותה.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+    </div>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-brand-wrap">
-        <a href="./" class="brand-link brand-link-footer" aria-label="UoonLiX">
-          <img src="assets/UoonLiX_swirl.svg" alt="" class="footer-swirl" width="38" height="36" aria-hidden="true">
-          <span class="brand-wordmark brand-wordmark-footer" dir="ltr"><span class="wm-uoon">Uoon</span><span class="wm-li">Li</span><span class="wm-x">X</span></span>
+      <div class="footer-brand-col">
+        <a href="index.html" class="brand-link brand-link-sm" aria-label="UoonLiX">
+          <img src="assets/UoonLiX_swirl.svg" alt="" class="brand-swirl" width="26" height="24" aria-hidden="true">
+          <span class="brand-wordmark" dir="ltr"><span class="wm-uoon">Uoon</span><span class="wm-li">Li</span><span class="wm-x">X</span></span>
         </a>
-        <div class="footer-brand" dir="ltr">Complex within. Simple for you.</div>
+        <div class="footer-tagline" dir="ltr">
+          <span>Complex within. Simple for you.</span>
+          <span class="footer-whisper">· Where is the X?</span>
+        </div>
       </div>
-      <div>
-        <span data-i18n="footerContactLabel">שאלה?</span>
+
+      <nav class="footer-nav" aria-label="קישורי תחתית" data-i18n-aria="footerAria">
+        <a href="index.html" data-i18n="navHome">דף הבית</a>
+        <a href="demo.html" data-i18n="navSampleReport">דוח לדוגמה</a>
         <a href="mailto:hello@uoonlix.com" dir="ltr">hello@uoonlix.com</a>
-      </div>
-      <nav class="footer-links" aria-label="קישורי תחתית" data-i18n-aria="footerAria">
-        <a href="./" data-i18n="pBackHome">לדף הראשי</a>
-        <a href="index.html#case" data-i18n="navCase">תיק לדוגמה</a>
       </nav>
     </div>
   </footer>
 
-  <script src="app.js" defer></script>
+  <script src="app.js"></script>
 </body>
 </html>
