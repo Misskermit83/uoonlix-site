@@ -34,9 +34,11 @@
 
       // Homepage Hero
       heroTitle: "איפה המשתמשים נתקעים, למה, ומה הדבר האחד ששווה לבדוק.",
-      heroSubtitle: "שלחו כמה צילומי מסך מהאתר או מהאפליקציה שלכם וקבלו אבחון ממוקד והמלצה מה כדאי לבדוק.",
+      heroSubtitleLine1: "לקוחות מתחילים הרשמה, הזמנה או קביעת תור ולא מסיימים?",
+      heroSubtitleLine2: "לפני שאתם משקיעים זמן וכסף בשינויים, גלו מה כדאי לבדוק ואם בכלל צריך לשנות משהו.",
+      heroSubtitleLine3: "שלחו 3-5 צילומי מסך וקבלו דוח קצר עם המלצה ממוקדת.",
       heroCta: "שלחו צילומי מסך לבדיקה",
-      heroSecondary: "לראות דוח לדוגמה",
+      heroSecondary: "לצפייה בדוח לדוגמה",
       heroCaption: "ללא צורך בגישה למערכת או לקוד.",
 
       // Homepage Example Section
@@ -76,6 +78,7 @@
       fSignalLabel: "מה גורם לכם לחשוב שיש בעיה?",
       fSignalPlaceholder: "לדוגמה: לקוחות מתחילים להזמין ולא מסיימים",
       fFilesLabel: "צרפו 3-5 צילומי מסך לפי הסדר",
+      fFilesHint: "צלמו את השלבים לפי הסדר, מתחילת הפעולה ועד לסיומה או לעצירה.",
       fDropAction: "בחירת קבצים או גרירה לכאן",
       fDropCaption: "ללא פרטים אישיים של לקוחות · PNG, JPG או WebP · עד 5 קבצים (עד 8MB לקובץ)",
       fEmailLabel: "לאיזו כתובת מייל לשלוח את האבחון?",
@@ -130,8 +133,10 @@
       dS3NameLabel: "שם",
       dS3NameVal: "דנה כהן",
       dS3MovedTag: "+ תוספת מוצעת (הוקדם ממסך 4)",
-      dViewOriginal: "המסכים המקוריים",
-      dViewProposed: "אחרי השינוי המוצע",
+      dViewOriginal: "לפני · המצב המקורי",
+      dViewProposed: "אחרי · עם השינוי המוצע",
+      dBadgeBefore: "לפני · נקודת העצירה",
+      dBadgeAfter: "אחרי · שינוי מוצע",
       dS3MovedText: "לא מחייבים עכשיו. ביטול ללא עלות עד 24 שעות לפני הפגישה",
       dS3CardLabel: "מספר כרטיס אשראי",
       dS3CardNote: "נדרש כרטיס לשמירת התור",
@@ -213,7 +218,9 @@
 
       // Homepage Hero
       heroTitle: "Where users get stuck, why, and the one thing worth testing.",
-      heroSubtitle: "Send a few screenshots from your website or app and receive a focused diagnosis with one clear recommendation on what to test.",
+      heroSubtitleLine1: "Customers starting a signup, checkout, or booking and dropping off?",
+      heroSubtitleLine2: "Before investing time and money in changes, find out what is worth testing and whether anything needs to change at all.",
+      heroSubtitleLine3: "Send 3-5 screenshots and get a short report with one focused recommendation.",
       heroCta: "Send screens for review",
       heroSecondary: "View sample report",
       heroCaption: "No access to your system or code required.",
@@ -255,6 +262,7 @@
       fSignalLabel: "What makes you think there is a problem?",
       fSignalPlaceholder: "Example: Customers start booking and drop off before confirming",
       fFilesLabel: "Attach 3-5 screenshots in order",
+      fFilesHint: "Capture the steps in order, from the start of the action until it finishes or stops.",
       fDropAction: "Choose files or drag them here",
       fDropCaption: "No personal customer details · PNG, JPG or WebP · up to 5 files (max 8MB each)",
       fEmailLabel: "Where should we send your diagnosis?",
@@ -309,8 +317,10 @@
       dS3NameLabel: "Name",
       dS3NameVal: "Dana Cohen",
       dS3MovedTag: "+ Proposed addition (moved from screen 4)",
-      dViewOriginal: "Original screens",
-      dViewProposed: "With proposed change",
+      dViewOriginal: "Before · Original screens",
+      dViewProposed: "After · Proposed change",
+      dBadgeBefore: "Before · Drop-off",
+      dBadgeAfter: "After · Proposed",
       dS3MovedText: "No charge today. Free cancellation up to 24 hours before the session.",
       dS3CardLabel: "Credit card number",
       dS3CardNote: "Card required to hold the slot",
@@ -464,10 +474,27 @@
     evEl.textContent = v.evidence;
     repEl.innerHTML = v.reportHtml;
 
+    var isAfter = currentDemoView === "proposed";
     var proposed = document.getElementById("demo-proposed-line");
     if (proposed) {
-      proposed.hidden = currentDemoView !== "proposed";
+      proposed.hidden = !isAfter;
     }
+    var s3Card = document.querySelector('.demo-screen[data-screen="3"]');
+    if (s3Card) {
+      s3Card.classList.toggle("is-after-state", isAfter);
+    }
+    var s3Badge = document.getElementById("demo-s3-state-badge");
+    if (s3Badge) {
+      s3Badge.textContent = isAfter ? dict.dBadgeAfter : dict.dBadgeBefore;
+      s3Badge.classList.toggle("is-after", isAfter);
+      s3Badge.classList.toggle("is-before", !isAfter);
+    }
+    var viewBtns = document.querySelectorAll(".demo-view-btn");
+    viewBtns.forEach(function (b) {
+      var active = b.getAttribute("data-view") === currentDemoView;
+      b.classList.toggle("is-active", active);
+      b.setAttribute("aria-selected", active ? "true" : "false");
+    });
   }
 
   function initDemoInteractions() {
@@ -488,6 +515,7 @@
       tabs.forEach(function (tab) {
         tab.addEventListener("click", function () {
           currentVerdict = tab.getAttribute("data-verdict") || "change";
+          currentDemoView = currentVerdict === "change" ? "proposed" : "original";
           tabs.forEach(function (t) {
             t.setAttribute("aria-selected", t === tab ? "true" : "false");
           });

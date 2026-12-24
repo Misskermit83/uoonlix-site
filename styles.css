@@ -1654,3 +1654,62 @@ html[lang="en"] .hero-title {
 .demo-view-btn[data-view="proposed"].is-active {
   color: #0D7A84;
 }
+
+/* Round 2 surgical polish */
+.hero-subtitle-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 32px;
+  max-width: 620px;
+  margin-inline: auto;
+}
+.hero-subtitle-group .hero-subtitle {
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+.hero-subtitle-value {
+  color: #142C43;
+  font-weight: 600;
+}
+@media (max-width: 640px) {
+  .hero-subtitle-group {
+    gap: 9px;
+    margin-bottom: 26px;
+  }
+  .hero-subtitle-group .hero-subtitle {
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+}
+.field-hint {
+  margin: -2px 0 8px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #526273;
+}
+.ds-state-badge {
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  letter-spacing: 0.01em;
+}
+.ds-state-badge.is-before {
+  background: #F1F5F9;
+  color: #526273;
+  border: 1px solid rgba(20, 44, 67, 0.1);
+}
+.ds-state-badge.is-after {
+  background: rgba(21, 158, 170, 0.14);
+  color: #0B6F78;
+  border: 1px solid rgba(21, 158, 170, 0.35);
+}
+.demo-screen.is-after-state {
+  border-color: #159EAA !important;
+  box-shadow: 0 0 0 3px rgba(21, 158, 170, 0.12);
+}

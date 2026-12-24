@@ -47,8 +47,8 @@
       <div class="container">
         <div class="demo-view-bar">
           <div class="demo-view-toggle" role="tablist" aria-label="תצוגת המסכים">
-            <button type="button" class="demo-view-btn is-active" role="tab" aria-selected="true" data-view="original" data-i18n="dViewOriginal">המסכים המקוריים</button>
-            <button type="button" class="demo-view-btn" role="tab" aria-selected="false" data-view="proposed" data-i18n="dViewProposed">אחרי השינוי המוצע</button>
+            <button type="button" class="demo-view-btn is-active" role="tab" aria-selected="true" data-view="original" data-i18n="dViewOriginal">לפני · המצב המקורי</button>
+            <button type="button" class="demo-view-btn" role="tab" aria-selected="false" data-view="proposed" data-i18n="dViewProposed">אחרי · עם השינוי המוצע</button>
           </div>
           <p class="demo-flow-hint" data-i18n="demoFlowHint">לחצו על אחד הממצאים למטה כדי להדגיש את המסכים הרלוונטיים.</p>
         </div>
@@ -86,7 +86,7 @@
           <article class="demo-screen demo-screen--suspect" data-screen="3">
             <div class="ds-top">
               <span class="ds-num" dir="ltr">03</span>
-              <span class="ds-badge" data-i18n="exFocusBadge">נקודת העצירה</span>
+              <span id="demo-s3-state-badge" class="ds-state-badge is-before" data-i18n="dBadgeBefore">לפני · נקודת העצירה</span>
             </div>
             <h2 class="ds-head" data-i18n="dS3Head">פרטים ותשלום</h2>
             <div class="ds-field">
