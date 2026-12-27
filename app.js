@@ -40,6 +40,12 @@
       heroCta: "שלחו צילומי מסך לבדיקה",
       heroSecondary: "לצפייה בדוח לדוגמה",
       heroCaption: "ללא צורך בגישה למערכת או לקוד.",
+      videoEyebrow: "איך זה עובד ב-30 שניות",
+      videoTitle: "צפו בדוגמה אמיתית לרגע אחד של עצירה.",
+      videoPlayLabel: "לצפייה בהדגמה (0:32)",
+      videoPlayAria: "ניגון הסרטון",
+      videoAria: "סרטון הדגמה קצר של UoonLiX",
+      videoCaption: "32 שניות · קריינות בעברית · דוגמה להמחשה",
 
       // Homepage Example Section
       exampleEyebrow: "דוגמה להמחשה · מערכת לקביעת תורים",
@@ -224,6 +230,12 @@
       heroCta: "Send screens for review",
       heroSecondary: "View sample report",
       heroCaption: "No access to your system or code required.",
+      videoEyebrow: "How it works in 30 seconds",
+      videoTitle: "Watch one real drop-off moment in 30 seconds.",
+      videoPlayLabel: "Watch walkthrough (0:32)",
+      videoPlayAria: "Play walkthrough video",
+      videoAria: "UoonLiX 30-second product walkthrough",
+      videoCaption: "32 seconds · Hebrew narration · Illustrative example",
 
       // Homepage Example Section
       exampleEyebrow: "Illustrative example · Appointment booking flow",
@@ -859,4 +871,29 @@
   initDemoInteractions();
   initPilotForm();
   applyTranslations();
+})();
+
+
+// Homepage V4 walkthrough player overlay
+(function initHomepageVideo() {
+  const frame = document.querySelector("[data-video-frame]");
+  const video = document.getElementById("uoonlix-demo-video");
+  const playBtn = document.querySelector("[data-video-play]");
+  if (!frame || !video || !playBtn) return;
+
+  playBtn.addEventListener("click", () => {
+    video.controls = true;
+    frame.classList.add("is-playing");
+    const p = video.play();
+    if (p && typeof p.catch === "function") p.catch(() => {});
+  });
+
+  video.addEventListener("play", () => {
+    frame.classList.add("is-playing");
+  });
+
+  video.addEventListener("ended", () => {
+    video.controls = false;
+    frame.classList.remove("is-playing");
+  });
 })();

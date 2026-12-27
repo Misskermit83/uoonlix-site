@@ -58,6 +58,41 @@
       </div>
     </section>
 
+    <!-- Section 1.5: 30-Second Product Walkthrough Video (Negative Band) -->
+    <section class="section-video" aria-labelledby="video-heading">
+      <div class="container">
+        <div class="video-band-head">
+          <span class="video-eyebrow" data-i18n="videoEyebrow">איך זה עובד ב-30 שניות</span>
+          <h2 id="video-heading" class="video-title" data-i18n="videoTitle">צפו בדוגמה אמיתית לרגע אחד של עצירה.</h2>
+        </div>
+
+        <div class="video-stage">
+          <div class="video-frame" data-video-frame>
+            <video
+              id="uoonlix-demo-video"
+              class="uoonlix-video"
+              playsinline
+              preload="metadata"
+              poster="assets/uoonlix-demo-v4-poster.jpg"
+              aria-label="סרטון הדגמה קצר של UoonLiX"
+              data-i18n-aria="videoAria"
+            >
+              <source src="assets/uoonlix-demo-v4.mp4" type="video/mp4">
+            </video>
+            <button type="button" class="video-play-overlay" data-video-play aria-label="ניגון הסרטון" data-i18n-aria="videoPlayAria">
+              <span class="video-play-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+                  <path d="M8.2 5.4c0-1 1.1-1.6 1.9-1.1l10.2 6.6c.8.5.8 1.7 0 2.2l-10.2 6.6c-.8.5-1.9-.1-1.9-1.1V5.4z"/>
+                </svg>
+              </span>
+              <span class="video-play-label" data-i18n="videoPlayLabel">לצפייה בהדגמה (0:32)</span>
+            </button>
+          </div>
+          <p class="video-caption" data-i18n="videoCaption">32 שניות · קריינות בעברית · דוגמה להמחשה</p>
+        </div>
+      </div>
+    </section>
+
     <!-- Section 2: One Calm Concrete Example -->
     <section class="section-example" aria-labelledby="example-eyebrow">
       <div class="container">
@@ -219,6 +254,8 @@
           <h2 class="closing-title" data-i18n="closingTitle">רוצים לראות איפה המשתמשים שלכם נעצרים?</h2>
           <a href="pilot.html" class="btn-primary" data-i18n="closingCta">שלחו צילומי מסך לבדיקה</a>
           <p class="closing-caption" data-i18n="closingCaption">3-5 צילומי מסך ותיאור קצר. ללא גישה למערכת.</p>
+          <div class="closing-divider" aria-hidden="true"></div>
+          <p class="closing-signature" dir="ltr">Complex within. Simple for you.</p>
         </div>
       </div>
     </section>
