@@ -21,9 +21,10 @@
       toggleAria: "Switch language to English",
 
       // Titles
-      homeTitle: "UoonLiX | איפה המשתמשים נתקעים, למה, ומה כדאי לבדוק",
+      homeTitle: "UoonLiX | איפה המשתמשים נעצרים, למה, ומה המהלך האחד ששווה לבדוק",
       pilotTitleDoc: "UoonLiX | בקשת אבחון",
       demoTitleDoc: "UoonLiX | דוח לדוגמה",
+      notFoundTitleDoc: "UoonLiX | הדף לא נמצא (404)",
 
       // Shared Nav & Footer
       navHome: "דף הבית",
@@ -33,39 +34,51 @@
       footerAria: "קישורי תחתית",
 
       // Homepage Hero
-      heroTitle: "איפה המשתמשים נתקעים, למה, ומה הדבר האחד ששווה לבדוק.",
+      heroTitle: "איפה המשתמשים נעצרים, למה, ומה המהלך האחד ששווה לבדוק.",
       heroSubtitleLine1: "לקוחות מתחילים הרשמה, הזמנה או קביעת תור ולא מסיימים?",
       heroSubtitleLine2: "לפני שאתם משקיעים זמן וכסף בשינויים, גלו מה כדאי לבדוק ואם בכלל צריך לשנות משהו.",
-      heroSubtitleLine3: "שלחו 3-5 צילומי מסך וקבלו דוח קצר עם המלצה ממוקדת.",
+      heroSubtitleLine3: "שלחו 3-5 צילומי מסך וקבלו תוך 48 שעות דוח קצר ב-3 חלקים: איפה העצירה, למה זה קורה, ומה המהלך האחד ששווה לבדוק.",
       heroCta: "שלחו צילומי מסך לבדיקה",
       heroSecondary: "לצפייה בדוח לדוגמה",
       heroCaption: "ללא צורך בגישה למערכת או לקוד.",
+
+      // Homepage How It Works (Text, 3 Steps)
+      howEyebrow: "איך זה עובד",
+      howTitle: "שלושה צעדים פשוטים, ללא גישה למערכת",
+      howStep1Title: "שולחים 3-5 צילומי מסך ותיאור קצר",
+      howStep1Desc: "מעלים את שלבי התהליך לפי הסדר וכותבים בקצרה מה הלקוח מנסה לעשות ואיפה נראה שיש בעיה.",
+      howStep2Title: "מקבלים תוך 48 שעות דוח ממוקד",
+      howStep2Desc: "הדוח מגיע למייל ב-3 חלקים ברורים: איפה העצירה, למה זה קורה, ומה המהלך האחד ששווה לבדוק.",
+      howStep3Title: "בודקים מהלך אחד לפני השקעה בשינוי גדול",
+      howStep3Desc: "יוצאים עם כיוון אחד ברור לבדיקה, או עם המלצה להשאיר את המצב כפי שהוא ולא לשנות סתם.",
+
+      // Homepage Video Band
       videoEyebrow: "איך זה עובד ב-30 שניות",
-      videoTitle: "צפו בדוגמה אמיתית לרגע אחד של עצירה.",
+      videoTitle: "צפו בדוגמה להמחשה לרגע אחד של עצירה.",
       videoPlayLabel: "לצפייה בהדגמה (0:32)",
       videoPlayAria: "ניגון הסרטון",
       videoAria: "סרטון הדגמה קצר של UoonLiX",
       videoCaption: "32 שניות · קריינות בעברית · דוגמה להמחשה",
 
       // Homepage Example Section
-      exampleEyebrow: "דוגמה להמחשה · מערכת לקביעת תורים",
+      exampleEyebrow: "דוגמה למבנה הדוח בלבד, לא נתוני לקוח · מערכת לקביעת תורים",
       exampleScreensAria: "שלושה מסכים לדוגמה",
       exScreen1: "בחירת שירות",
       exScreen2: "בחירת מועד",
       exScreen3: "פרטי תשלום",
       exFocusBadge: "נקודת העצירה",
-      exWhereTitle: "איפה?",
+      exWhereTitle: "איפה העצירה",
       exWhereBody: "במסך שבו מתבקש כרטיס אשראי.",
-      exWhyTitle: "למה?",
+      exWhyTitle: "למה זה קורה",
       exWhyBody: "ייתכן שהלקוחה לא יודעת אם תחויב עכשיו.",
-      exCheckTitle: "מה כדאי לבדוק?",
-      exCheckBody: "האם הבהרת תנאי החיוב לפני הזנת הכרטיס מפחיתה את הנטישה.",
+      exCheckTitle: "מה המהלך האחד ששווה לבדוק",
+      exCheckBody: "להבהיר את תנאי החיוב והביטול לפני הזנת הכרטיס, ולבדוק אם העצירה פוחתת.",
       exFullReportLink: "לצפייה בדוח המלא לדוגמה",
 
       // Homepage Differentiator
       diffHeadline: "לא כל בעיה דורשת תיקון. לפעמים הדבר הנכון ביותר הוא לא לשנות דבר.",
       out1Title: "יש שינוי שכדאי לבדוק.",
-      out1Desc: "זיהינו נקודת עצירה ברורה ויש שינוי אחד ממוקד שאפשר לבחון מיד.",
+      out1Desc: "זיהינו נקודת עצירה ברורה ויש מהלך אחד ממוקד שאפשר לבחון מיד.",
       out2Title: "עדיף להשאיר את המצב כפי שהוא.",
       out2Desc: "גם כשיש פער על המסך, אנשים עוברים אותו בהצלחה ולא כדאי לגעת סתם.",
       out3Title: "חסר מידע כדי לקבל החלטה.",
@@ -77,16 +90,16 @@
       closingCaption: "3-5 צילומי מסך ותיאור קצר. ללא גישה למערכת.",
 
       // Pilot Page
-      pilotTitle: "בואו נבדוק איפה המשתמשים שלכם נתקעים.",
+      pilotTitle: "בואו נבדוק איפה המשתמשים שלכם נעצרים.",
       pilotSubtitle: "כמה צילומי מסך ותיאור קצר. זה כל מה שאנחנו צריכים.",
       fGoalLabel: "מה המשתמש מנסה לעשות?",
       fGoalPlaceholder: "לדוגמה: לקבוע תור באתר",
       fSignalLabel: "מה גורם לכם לחשוב שיש בעיה?",
       fSignalPlaceholder: "לדוגמה: לקוחות מתחילים להזמין ולא מסיימים",
       fFilesLabel: "צרפו 3-5 צילומי מסך לפי הסדר",
-      fFilesHint: "צלמו את השלבים לפי הסדר, מתחילת הפעולה ועד לסיומה או לעצירה.",
+      fFilesHint: "צלמו את השלבים לפי הסדר, מתחילת הפעולה ועד לסיומה או לעצירה (נדרש לפחות צילום מסך אחד).",
       fDropAction: "בחירת קבצים או גרירה לכאן",
-      fDropCaption: "ללא פרטים אישיים של לקוחות · PNG, JPG או WebP · עד 5 קבצים (עד 8MB לקובץ)",
+      fDropCaption: "ללא פרטים אישיים של לקוחות · PNG, JPG או WebP · עד 5 קבצים (לפחות 1, עד 8MB לקובץ)",
       fEmailLabel: "לאיזו כתובת מייל לשלוח את האבחון?",
       pilotInfoLine: "במסגרת הפיילוט: ללא עלות · האבחון מגיע תוך 48 שעות · הצילומים משמשים לאבחון בלבד.",
       fSubmitBtn: "שלחו לבדיקה",
@@ -104,6 +117,7 @@
       // Pilot Validation & Errors
       errGoal: "אנא כתבו בקצרה מה המשתמש מנסה לעשות.",
       errSignal: "אנא תארו בקצרה מה גורם לכם לחשוב שיש בעיה.",
+      errFilesRequired: "יש לצרף לפחות צילום מסך אחד לפני השליחה",
       errEmail: "אנא הזינו כתובת מייל תקינה.",
       errFileType: "אפשר לצרף רק קובצי תמונה מסוג PNG, JPG או WebP.",
       errFileSize: "כל קובץ יכול להיות עד 8MB. אנא בחרו תמונה קטנה יותר.",
@@ -117,12 +131,13 @@
       qa2Q: "מה קורה עם צילומי המסך שנשלחים?",
       qa2A: "הצילומים נשמרים לצורך הכנת האבחון בלבד ואינם נמסרים לצד שלישי. מומלץ להסתיר שמות או פרטים אישיים של לקוחות.",
       qa3Q: "מה מקבלים בתשובה?",
-      qa3A: "דוח קצר וברור למייל תוך 48 שעות: איפה המשתמשים נעצרים, למה זה קורה, ומה הדבר האחד ששווה לבדוק.",
+      qa3A: "דוח קצר וברור למייל תוך 48 שעות ב-3 חלקים: (1) איפה העצירה, (2) למה זה קורה, (3) מה המהלך האחד ששווה לבדוק.",
 
       // Demo Page
       demoEyebrow: "דוח לדוגמה · מערכת לקביעת תורים",
-      demoTitleHtml: 'איך נראה אבחון מלא של <span dir="ltr" class="brand-inline">UoonLiX</span>',
-      demoSubtitle: "לקוחה רוצה לקבוע פגישת ייעוץ. ארבעה מסכים, ובאחד מהם היא נעצרת. זו דוגמה להמחשה עם נתונים מומצאים.",
+      demoTitleHtml: 'איך נראה דוח האבחון של <span dir="ltr" class="brand-inline">UoonLiX</span>',
+      demoSubtitle: "תרחיש להמחשת המבנה: לקוחה מנסה לקבוע פגישת ייעוץ בארבעה מסכים. הדוח מבוסס על מה שרואים במסכים בלבד, ב-3 חלקים ברורים.",
+      demoSampleNotice: "דוגמה למבנה הדוח בלבד, לא נתוני לקוח",
       demoScreensAria: "ארבעת מסכי הדוגמה",
       demoFlowHint: "לחצו על אחד הממצאים למטה כדי להדגיש את המסכים הרלוונטיים.",
       dS1Head: "בחירת שירות",
@@ -152,56 +167,54 @@
       dS4Note: "לא חויבתם. ביטול ללא עלות עד 24 שעות לפני הפגישה",
       dS4Status: "אישור נשלח למייל",
 
-      dL1Title: "מה זיהינו",
-      dL1Intro: "רק עובדות שרואים במסכים עצמם. לחצו על ממצא כדי לסמן אותו למעלה.",
+      dL1Title: "איפה העצירה",
+      dL1Intro: "רק עובדות שרואים במסכים עצמם. לחצו על ממצא כדי לסמן את המסכים הרלוונטיים למעלה.",
       dF1Loc: "מסכים 1 ו-3",
       dF1Text: "כרטיס אשראי נדרש במסך 3. במסכים 1 ו-2 אין לו שום אזכור.",
       dF2Loc: "מסך 3",
       dF2Text: "ליד שדה הכרטיס לא כתוב אם מחייבים עכשיו, וכמה.",
       dF3Loc: "מסכים 3 ו-4",
-      dF3Text: 'תנאי הביטול מופיעים רק במסך 4, אחרי הלחיצה על "אישור".',
+      dF3Text: 'תנאי הביטול והבהרת החיוב מופיעים רק במסך 4, אחרי הלחיצה על "אישור".',
 
       dL2Title: "למה זה קורה",
-      dL2K1: "איפה המשתמש נעצר",
-      dL2V1: "הלקוחה נעצרת ליד שדה כרטיס האשראי.",
+      dL2K1: "נקודת העצירה",
+      dL2V1: "הלקוחה נעצרת ליד שדה כרטיס האשראי במסך 3.",
       dL2K2: "ההסבר המפתה",
-      dL2V2: '"הטופס ארוך מדי". אבל יש בו רק שלושה שדות.',
+      dL2V2: '"הטופס ארוך מדי". אבל יש בו רק שני שדות.',
       dL2K3: "ההשערה",
-      dL2V3: "מבקשים ממנה להתחייב לפני שהיא יודעת אם תחויב עכשיו. התשובה כבר קיימת, אבל מופיעה מסך אחד מאוחר מדי.",
-      dL2K4: "איך נדע אם טעינו",
-      dL2V4: "אם גם כשהתנאים כתובים ליד השדה אנשים ממשיכים להיעצר באותו מקום, ההשערה שגויה.",
+      dL2V3: 'מבקשים ממנה להתחייב לפני שהיא יודעת אם תחויב עכשיו. התשובה ("לא חויבתם") כבר קיימת, אבל מופיעה מסך אחד מאוחר מדי.',
+      dL2K4: "מה עובד ומה עדיין לא ידוע",
+      dL2V4: "השירות והמועד כבר נבחרו והביטול באמת ללא עלות. מצילומי המסך בלבד לא ידוע כמה לקוחות נעצרות כאן בפועל או פונות בטלפון במקום.",
+      dL2K5: "איך נדע אם טעינו",
+      dL2V5: "אם גם כשהתנאים כתובים ליד השדה אנשים ממשיכים להיעצר באותו מקום, ההשערה שגויה.",
 
-      dL3Title: "במה זה תלוי",
-      dL3K1: "מה עובד לטובת התהליך",
-      dL3V1: "השירות והמועד כבר נבחרו. הביטול באמת ללא עלות.",
-      dL3K2: "מה חוסם",
-      dL3V2: 'אין תשובה לשאלה "מחייבים אותי עכשיו?" ברגע שבו היא עולה.',
-      dL3K3: "מה עדיין לא ידוע",
-      dL3V3: "כמה לקוחות נעצרות כאן בפועל, וכמה מהן קובעות בטלפון במקום.",
-
-      dL4Title: "מה כדאי לעשות",
-      dL4Intro: "אותם ארבעה מסכים. ההמלצה משתנה לפי מה שקורה אצלכם בפועל:",
+      dL3Title: "מה המהלך האחד ששווה לבדוק",
+      dL3Intro: "אותם ארבעה מסכים. ההמלצה משתנה לפי ההקשר שתיארתם לנו על מה שקורה אצלכם בפועל (דוגמה למבנה בלבד, לא נתוני לקוח):",
       dVerdictTabsAria: "בחירת תוצאה אפשרית",
       dTabChange: "יש שינוי שכדאי לבדוק",
       dTabLeave: "עדיף להשאיר את המצב כפי שהוא",
       dTabMissing: "חסר מידע כדי לקבל החלטה",
-      dEvidenceLabel: "מה רואים בנתונים",
+      dEvidenceLabel: "מתי תתקבל ההמלצה הזו",
       dRecommendLabel: "ההמלצה שלנו",
       verdicts: {
         change: {
-          evidence: "חמש לקוחות קיבלו את המשימה. ארבע נעצרו בשדה כרטיס האשראי ושאלו אם מחייבים עכשיו.",
-          reportHtml: '<strong>שינוי אחד לבדיקה:</strong> להקדים את השורה ממסך 4 אל מעל שדה הכרטיס: "לא מחייבים עכשיו. ביטול ללא עלות עד 24 שעות לפני הפגישה". לא נוגעים בשום דבר אחר. <strong>איך נדע שעבד:</strong> בודקים עם חמש לקוחות נוספות אם השאלה והעצירה נעלמו.'
+          evidence: "כאשר בצילומי המסך מזוהה פער ברור (כאן: דרישת כרטיס אשראי בלי הסבר על חיוב), ובתיאור ששלחתם דיווחתם על עצירה או שאלות חוזרות בדיוק בשלב הזה.",
+          reportHtml: '<strong>מהלך אחד לבדיקה:</strong> להקדים את השורה ממסך 4 אל מעל שדה הכרטיס: "לא מחייבים עכשיו. ביטול ללא עלות עד 24 שעות לפני הפגישה". לא נוגעים בשום דבר אחר. <strong>איך נדע שעבד:</strong> בודקים אם הפניות והעצירה בשלב הזה פוחתות אחרי השינוי.'
         },
         leave: {
-          evidence: "מתוך 40 לקוחות שהגיעו למסך 3, 37 השלימו את ההזמנה. אף אחת לא פנתה לשאול על חיוב.",
+          evidence: "כאשר יש פער על המסך, אבל לפי מה ששיתפתם רוב הלקוחות עוברות את השלב הזה בלי קושי ולא עולות שאלות על חיוב.",
           reportHtml: "<strong>משאירים כמו שזה.</strong> הפער קיים על המסך, אבל אין סימן שהוא עוצר לקוחות בפועל. <strong>מתי לחזור לבדוק:</strong> אם יתחילו להגיע שאלות או נטישה סביב החיוב."
         },
         missing: {
-          evidence: "קיבלנו רק את ארבעת צילומי המסך, בלי נתוני השלמה או תצפית על לקוחות.",
-          reportHtml: "<strong>לא מנחשים.</strong> יש פער ויש השערה, אבל עדיין אין סימן שמישהי באמת נעצרה כאן. <strong>מה חסר כדי להכריע:</strong> כמה מגיעות למסך 3 וכמה מסיימות, או שלוש לקוחות שינסו לקבוע תור מולכם."
+          evidence: "כאשר נשלחו רק צילומי המסך, בלי מידע מכם על מה קורה בפועל בשלב הזה. מצילומי מסך בלבד אי אפשר לדעת כמה לקוחות נעצרות.",
+          reportHtml: "<strong>לא מנחשים.</strong> יש פער ברור ויש השערה, אבל מצילומי המסך לבדם אי אפשר לדעת אם לקוחות אכן נעצרות כאן. <strong>מה חסר כדי להכריע:</strong> לדעת אם יש נטישה מורגשת במסך 3, או תצפית קצרה על לקוחות שמנסות לקבוע תור."
         }
       },
-      demoClosingTitle: "רוצים אבחון ממוקד כזה גם לתהליך שלכם?"
+      demoClosingTitle: "רוצים אבחון ממוקד כזה גם לתהליך שלכם?",
+
+      // 404 Page
+      nfTitle: "הדף שחיפשתם לא נמצא.",
+      nfDesc: "ייתכן שהכתובת השתנתה או שנפלה טעות בקישור. אפשר לחזור לדף הבית, לצפות בדוח לדוגמה, או לשלוח צילומי מסך לאבחון."
     },
 
     en: {
@@ -211,9 +224,10 @@
       toggleAria: "החלפת שפה לעברית",
 
       // Titles
-      homeTitle: "UoonLiX | Where users get stuck, why, and what to test",
+      homeTitle: "UoonLiX | Where users pause, why it happens, and the one move worth testing",
       pilotTitleDoc: "UoonLiX | Request a Diagnosis",
       demoTitleDoc: "UoonLiX | Sample Report",
+      notFoundTitleDoc: "UoonLiX | Page Not Found (404)",
 
       // Shared Nav & Footer
       navHome: "Home",
@@ -223,39 +237,51 @@
       footerAria: "Footer links",
 
       // Homepage Hero
-      heroTitle: "Where users get stuck, why, and the one thing worth testing.",
+      heroTitle: "Where users pause, why it happens, and the one move worth testing.",
       heroSubtitleLine1: "Customers starting a signup, checkout, or booking and dropping off?",
       heroSubtitleLine2: "Before investing time and money in changes, find out what is worth testing and whether anything needs to change at all.",
-      heroSubtitleLine3: "Send 3-5 screenshots and get a short report with one focused recommendation.",
+      heroSubtitleLine3: "Send 3-5 screenshots and receive a short 3-part report within 48 hours: where users pause, why it happens, and the one move worth testing.",
       heroCta: "Send screens for review",
       heroSecondary: "View sample report",
       heroCaption: "No access to your system or code required.",
+
+      // Homepage How It Works (Text, 3 Steps)
+      howEyebrow: "How it works",
+      howTitle: "Three simple steps, no system access required",
+      howStep1Title: "Send 3-5 screenshots and a short note",
+      howStep1Desc: "Upload the flow steps in order and briefly explain what the user is trying to do and where friction seems to happen.",
+      howStep2Title: "Receive a focused report within 48 hours",
+      howStep2Desc: "Delivered to your email in one clear 3-part structure: where users pause, why it happens, and the one move worth testing.",
+      howStep3Title: "Test one move before investing in a big redesign",
+      howStep3Desc: "Walk away with one clear adjustment to test first, or a recommendation to leave things untouched.",
+
+      // Homepage Video Band
       videoEyebrow: "How it works in 30 seconds",
-      videoTitle: "Watch one real drop-off moment in 30 seconds.",
+      videoTitle: "Watch an illustrative walkthrough of one drop-off moment.",
       videoPlayLabel: "Watch walkthrough (0:32)",
       videoPlayAria: "Play walkthrough video",
       videoAria: "UoonLiX 30-second product walkthrough",
       videoCaption: "32 seconds · Hebrew narration · Illustrative example",
 
       // Homepage Example Section
-      exampleEyebrow: "Illustrative example · Appointment booking flow",
+      exampleEyebrow: "Structure sample only, not client data · Appointment booking flow",
       exampleScreensAria: "Three sample screens",
       exScreen1: "Choose service",
       exScreen2: "Pick a time",
       exScreen3: "Payment",
       exFocusBadge: "Sticking point",
-      exWhereTitle: "Where?",
+      exWhereTitle: "Where users pause",
       exWhereBody: "On the screen asking for a credit card.",
-      exWhyTitle: "Why?",
+      exWhyTitle: "Why it happens",
       exWhyBody: "The customer may not know whether she will be charged right now.",
-      exCheckTitle: "What is worth testing?",
-      exCheckBody: "Whether clarifying billing terms before the card field reduces drop-off.",
+      exCheckTitle: "The one move worth testing",
+      exCheckBody: "Clarify billing and cancellation terms right before the card field, and check whether hesitation drops.",
       exFullReportLink: "View the full sample report",
 
       // Homepage Differentiator
       diffHeadline: "Not every issue needs a fix. Sometimes the smartest move is to change nothing at all.",
       out1Title: "There is one change worth testing.",
-      out1Desc: "We found a clear sticking point and one focused adjustment you can test right away.",
+      out1Desc: "We found a clear sticking point and one focused move you can test right away.",
       out2Title: "Better to leave it as is.",
       out2Desc: "Even if a screen looks imperfect, users move past it smoothly and touching it adds risk.",
       out3Title: "More information is needed to decide.",
@@ -267,16 +293,16 @@
       closingCaption: "3-5 screenshots and a short note. No system access needed.",
 
       // Pilot Page
-      pilotTitle: "Let's find where your users get stuck.",
+      pilotTitle: "Let's find where your users pause.",
       pilotSubtitle: "A few screenshots and a short note. That is all we need.",
       fGoalLabel: "What is the user trying to do?",
       fGoalPlaceholder: "Example: Book an appointment on our website",
       fSignalLabel: "What makes you think there is a problem?",
       fSignalPlaceholder: "Example: Customers start booking and drop off before confirming",
       fFilesLabel: "Attach 3-5 screenshots in order",
-      fFilesHint: "Capture the steps in order, from the start of the action until it finishes or stops.",
+      fFilesHint: "Capture the steps in order, from the start of the action until it finishes or stops (at least one screenshot is required).",
       fDropAction: "Choose files or drag them here",
-      fDropCaption: "No personal customer details · PNG, JPG or WebP · up to 5 files (max 8MB each)",
+      fDropCaption: "No personal customer details · PNG, JPG or WebP · 1 to 5 files (max 8MB each)",
       fEmailLabel: "Where should we send your diagnosis?",
       pilotInfoLine: "During the pilot: free of charge · Delivered within 48 hours · Screenshots are used strictly for your diagnosis.",
       fSubmitBtn: "Send for review",
@@ -294,6 +320,7 @@
       // Pilot Validation & Errors
       errGoal: "Please briefly describe what the user is trying to do.",
       errSignal: "Please briefly share what makes you think there is a problem.",
+      errFilesRequired: "Please attach at least one screenshot before submitting.",
       errEmail: "Please enter a valid email address.",
       errFileType: "Only PNG, JPG, or WebP images are supported.",
       errFileSize: "Each file must be 8MB or smaller. Please choose a smaller image.",
@@ -307,12 +334,13 @@
       qa2Q: "What happens to the screenshots we share?",
       qa2A: "They are used exclusively to prepare your diagnosis and are never shared with third parties. Please blur or use dummy data for any personal details.",
       qa3Q: "What will we receive back?",
-      qa3A: "A short, clear report by email within 48 hours: where users pause, why it happens, and the one thing worth testing.",
+      qa3A: "A short, clear 3-part report by email within 48 hours: (1) where users pause, (2) why it happens, and (3) the one move worth testing.",
 
       // Demo Page
       demoEyebrow: "Sample report · Appointment booking flow",
-      demoTitleHtml: 'What a full <span class="brand-inline">UoonLiX</span> diagnosis looks like',
-      demoSubtitle: "A customer wants to book a consultation. Four screens, and on one of them she hesitates. This is an illustrative example with sample numbers.",
+      demoTitleHtml: 'What a <span class="brand-inline">UoonLiX</span> diagnosis report looks like',
+      demoSubtitle: "An illustrative scenario showing the structure: a customer tries to book a consultation across four screens. Based strictly on what is visible on screen, in 3 clear parts.",
+      demoSampleNotice: "Structure sample only, not client data",
       demoScreensAria: "Four sample screens",
       demoFlowHint: "Click any finding below to highlight the matching screens above.",
       dS1Head: "Choose service",
@@ -342,8 +370,8 @@
       dS4Note: "You were not charged. Free cancellation up to 24 hours before the session.",
       dS4Status: "Confirmation sent by email",
 
-      dL1Title: "What we noticed",
-      dL1Intro: "Only facts visible on the screens themselves. Select a finding to highlight it above.",
+      dL1Title: "Where users pause",
+      dL1Intro: "Only facts visible on the screens themselves. Select a finding to highlight the matching screens above.",
       dF1Loc: "Screens 1 & 3",
       dF1Text: "A credit card is requested on screen 3, with no mention of it on screens 1 or 2.",
       dF2Loc: "Screen 3",
@@ -351,47 +379,45 @@
       dF3Loc: "Screens 3 & 4",
       dF3Text: 'Cancellation and billing terms only appear on screen 4, after clicking "Confirm".',
 
-      dL2Title: "Why this happens",
-      dL2K1: "Where the user pauses",
-      dL2V1: "The customer stops at the credit card field.",
+      dL2Title: "Why it happens",
+      dL2K1: "Sticking point",
+      dL2V1: "The customer stops at the credit card field on screen 3.",
       dL2K2: "The tempting explanation",
-      dL2V2: '"The form is too long." Yet it only has three fields.',
+      dL2V2: '"The form is too long." Yet it only has two fields.',
       dL2K3: "The hypothesis",
-      dL2V3: "She is asked to commit before knowing whether she will be charged now. The answer already exists, just one screen too late.",
-      dL2K4: "How we would know we are wrong",
-      dL2V4: "If users still pause at the exact same spot after the terms appear beside the field, the hypothesis is wrong.",
+      dL2V3: 'She is asked to commit before knowing whether she will be charged now. The answer ("You were not charged") already exists, just one screen too late.',
+      dL2K4: "What works and what remains unknown",
+      dL2V4: "The service and time slot are already chosen and cancellation truly is free. From screenshots alone, it is unknown how many customers actually drop off here or call by phone instead.",
+      dL2K5: "How we would know we are wrong",
+      dL2V5: "If users still pause at the exact same spot after the terms appear beside the field, the hypothesis is wrong.",
 
-      dL3Title: "What it depends on",
-      dL3K1: "Working in its favor",
-      dL3V1: "The service and time slot are already chosen. Cancellation truly is free.",
-      dL3K2: "What gets in the way",
-      dL3V2: 'No answer to "Am I being charged right now?" at the moment the question arises.',
-      dL3K3: "Still unknown",
-      dL3V3: "How many customers actually stop here, and how many call by phone instead.",
-
-      dL4Title: "What to do next",
-      dL4Intro: "The exact same four screens. The recommendation changes depending on what happens in practice:",
+      dL3Title: "The one move worth testing",
+      dL3Intro: "The exact same four screens. The recommendation changes depending on the context you share about what happens in practice (structure sample only, not client data):",
       dVerdictTabsAria: "Choose a possible outcome",
       dTabChange: "One change worth testing",
       dTabLeave: "Better to leave as is",
       dTabMissing: "Not enough information yet",
-      dEvidenceLabel: "What the data shows",
+      dEvidenceLabel: "When this recommendation applies",
       dRecommendLabel: "Our recommendation",
       verdicts: {
         change: {
-          evidence: "Five customers tried the task. Four paused at the card field and asked if they would be charged immediately.",
-          reportHtml: '<strong>One change to test:</strong> Move the reassurance line from screen 4 directly above the card field: "No charge today. Free cancellation up to 24 hours before the session." Change nothing else. <strong>How to check:</strong> Run five more customers through and see if the hesitation disappears.'
+          evidence: "When the screenshots reveal a clear gap (here: requesting a card with no billing explanation) and your note reports drop-off or repeated questions at that exact step.",
+          reportHtml: '<strong>One move to test:</strong> Move the reassurance line from screen 4 directly above the card field: "No charge today. Free cancellation up to 24 hours before the session." Change nothing else. <strong>How to check:</strong> See whether questions and drop-off at this step decrease after the change.'
         },
         leave: {
-          evidence: "Out of 40 customers who reached screen 3, 37 completed booking. None contacted support about billing.",
+          evidence: "When a gap appears on screen, yet based on what you shared most customers move past this step smoothly with no billing questions.",
           reportHtml: "<strong>Leave it as is.</strong> The gap exists on screen, but there is no sign it actually stops customers. <strong>When to revisit:</strong> If billing questions or drop-offs start showing up."
         },
         missing: {
-          evidence: "We only received the four screenshots, with no completion numbers or user observations.",
-          reportHtml: "<strong>Do not guess.</strong> There is a gap and a hypothesis, but no proof anyone is stopping here yet. <strong>What is missing:</strong> How many reach screen 3 versus finish, or watching three customers try to book."
+          evidence: "When only screenshots were shared, with no context on what happens in practice at this step. Screenshots alone cannot tell how many customers actually stop.",
+          reportHtml: "<strong>Do not guess.</strong> There is a clear gap and a hypothesis, but screenshots alone cannot prove anyone is stopping here. <strong>What is missing to decide:</strong> Knowing whether drop-off actually clusters on screen 3, or observing customers trying to book."
         }
       },
-      demoClosingTitle: "Want a focused diagnosis like this for your own flow?"
+      demoClosingTitle: "Want a focused diagnosis like this for your own flow?",
+
+      // 404 Page
+      nfTitle: "The page you were looking for could not be found.",
+      nfDesc: "The link may have changed or there might be a typo in the address. You can head back home, view the sample report, or send screenshots for a diagnosis."
     }
   };
 
@@ -422,6 +448,7 @@
     if (page === "home") document.title = dict.homeTitle;
     else if (page === "pilot") document.title = dict.pilotTitleDoc;
     else if (page === "demo") document.title = dict.demoTitleDoc;
+    else if (page === "404") document.title = dict.notFoundTitleDoc;
 
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var key = el.getAttribute("data-i18n");
@@ -682,6 +709,16 @@
       selectedFiles.push(f);
     }
 
+    if (selectedFiles.length > 0) {
+      var errEl = document.getElementById("pilot-error");
+      if (errEl) {
+        errEl.textContent = "";
+        errEl.hidden = true;
+      }
+      var dz = document.getElementById("pilot-dropzone");
+      if (dz) dz.classList.remove("is-error");
+    }
+
     showFileNote(warning);
     renderFileList();
   }
@@ -784,6 +821,15 @@
         return;
       }
 
+      if (selectedFiles.length === 0) {
+        setError(dict.errFilesRequired);
+        if (dropzone) {
+          dropzone.classList.add("is-error");
+          dropzone.focus();
+        }
+        return;
+      }
+
       if (!email || !isValidEmail(email)) {
         setError(dict.errEmail);
         if (emailEl) emailEl.focus();
@@ -803,6 +849,7 @@
       }
 
       setError("");
+      if (dropzone) dropzone.classList.remove("is-error");
       isSubmitting = true;
       if (submitBtn) {
         submitBtn.disabled = true;
@@ -836,7 +883,17 @@
           return;
         }
 
-        lastUploadedCount = typeof data.uploaded_count === "number" ? data.uploaded_count : selectedFiles.length;
+        var serverCount =
+          typeof data.uploaded_count === "number"
+            ? data.uploaded_count
+            : (Array.isArray(data.files) ? data.files.length : selectedFiles.length);
+
+        if (serverCount <= 0) {
+          setError(dict.errNetwork);
+          return;
+        }
+
+        lastUploadedCount = serverCount;
         updateConfirmFilesLine();
         form.hidden = true;
         if (confirmEl) confirmEl.hidden = false;
@@ -858,6 +915,7 @@
         lastUploadedCount = 0;
         showFileNote("");
         setError("");
+        if (dropzone) dropzone.classList.remove("is-error");
         renderFileList();
         form.hidden = false;
         if (confirmEl) confirmEl.hidden = true;
