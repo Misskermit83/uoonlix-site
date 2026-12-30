@@ -2116,3 +2116,17 @@ html[lang="en"] .hero-title {
     padding: 20px 18px;
   }
 }
+
+@media (max-width: 420px) {
+  .header-inner {
+    gap: 10px;
+  }
+
+  .header-actions {
+    gap: 10px;
+  }
+
+  .header-link {
+    font-size: 0.8125rem;
+  }
+}
