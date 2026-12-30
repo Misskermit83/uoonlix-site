@@ -4,11 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>UoonLiX | דוח לדוגמה</title>
-  <meta name="description" content="דוח מלא לדוגמה של UoonLiX: ארבעה מסכים של מערכת לקביעת תורים, מה זיהינו, למה זה קורה, במה זה תלוי ומה כדאי לעשות.">
+  <meta name="description" content="דוגמה למבנה הדוח של UoonLiX ב-3 חלקים: איפה העצירה, למה זה קורה, ומה המהלך האחד ששווה לבדוק.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="UoonLiX | דוח לדוגמה">
-  <meta property="og:description" content="ראו איך נראה אבחון מלא של UoonLiX למערכת לקביעת תורים.">
-  <meta property="og:image" content="assets/og-card.png">
+  <meta property="og:site_name" content="UoonLiX">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:title" content="UoonLiX | דוח לדוגמה (מבנה האבחון)">
+  <meta property="og:description" content="דוגמה למבנה הדוח של UoonLiX ב-3 חלקים: איפה העצירה, למה זה קורה, ומה המהלך האחד ששווה לבדוק.">
+  <meta property="og:image" content="https://uoonlix.com/assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UoonLiX | דוח לדוגמה (מבנה האבחון)">
+  <meta name="twitter:description" content="דוגמה למבנה הדוח של UoonLiX ב-3 חלקים: איפה העצירה, למה זה קורה, ומה המהלך האחד ששווה לבדוק.">
+  <meta name="twitter:image" content="https://uoonlix.com/assets/og-card.png">
   <link rel="icon" type="image/svg+xml" href="assets/UoonLiX_swirl.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,8 +42,9 @@
       <div class="container">
         <div class="demo-hero-inner">
           <p class="section-eyebrow" data-i18n="demoEyebrow">דוח לדוגמה · מערכת לקביעת תורים</p>
-          <h1 class="demo-title" data-i18n-html="demoTitleHtml">איך נראה אבחון מלא של <span dir="ltr" class="brand-inline">UoonLiX</span></h1>
-          <p class="demo-subtitle" data-i18n="demoSubtitle">לקוחה רוצה לקבוע פגישת ייעוץ. ארבעה מסכים, ובאחד מהם היא נעצרת. זו דוגמה להמחשה עם נתונים מומצאים.</p>
+          <h1 class="demo-title" data-i18n-html="demoTitleHtml">איך נראה דוח האבחון של <span dir="ltr" class="brand-inline">UoonLiX</span></h1>
+          <p class="demo-subtitle" data-i18n="demoSubtitle">תרחיש להמחשת המבנה: לקוחה מנסה לקבוע פגישת ייעוץ בארבעה מסכים. הדוח מבוסס על מה שרואים במסכים בלבד, ב-3 חלקים ברורים.</p>
+          <p class="sample-notice" data-i18n="demoSampleNotice">דוגמה למבנה הדוח בלבד, לא נתוני לקוח</p>
         </div>
       </div>
     </section>
@@ -121,17 +128,17 @@
       </div>
     </section>
 
-    <!-- Full 4-Layer Report in Customer Language -->
+    <!-- Unified 3-Part Report -->
     <section class="demo-report-section">
       <div class="container">
         <div class="report-layers">
-          <!-- Layer 1: מה זיהינו -->
+          <!-- Part 1: איפה העצירה -->
           <section class="report-layer" aria-labelledby="layer-1-title">
             <div class="layer-header">
               <span class="layer-num" dir="ltr">01</span>
-              <h2 id="layer-1-title" class="layer-title" data-i18n="dL1Title">מה זיהינו</h2>
+              <h2 id="layer-1-title" class="layer-title" data-i18n="dL1Title">איפה העצירה</h2>
             </div>
-            <p class="layer-intro" data-i18n="dL1Intro">רק עובדות שרואים במסכים עצמם. לחצו על ממצא כדי לסמן אותו למעלה.</p>
+            <p class="layer-intro" data-i18n="dL1Intro">רק עובדות שרואים במסכים עצמם. לחצו על ממצא כדי לסמן את המסכים הרלוונטיים למעלה.</p>
 
             <div class="findings-list">
               <button type="button" class="finding-btn" data-highlight-screens="1,3">
@@ -144,12 +151,12 @@
               </button>
               <button type="button" class="finding-btn" data-highlight-screens="3,4">
                 <span class="finding-loc" data-i18n="dF3Loc">מסכים 3 ו-4</span>
-                <span class="finding-text" data-i18n="dF3Text">תנאי הביטול מופיעים רק במסך 4, אחרי הלחיצה על "אישור".</span>
+                <span class="finding-text" data-i18n="dF3Text">תנאי הביטול והבהרת החיוב מופיעים רק במסך 4, אחרי הלחיצה על "אישור".</span>
               </button>
             </div>
           </section>
 
-          <!-- Layer 2: למה זה קורה -->
+          <!-- Part 2: למה זה קורה -->
           <section class="report-layer" aria-labelledby="layer-2-title">
             <div class="layer-header">
               <span class="layer-num" dir="ltr">02</span>
@@ -158,54 +165,35 @@
 
             <div class="kv-list">
               <div class="kv-row">
-                <div class="kv-key" data-i18n="dL2K1">איפה המשתמש נעצר</div>
-                <div class="kv-val" data-i18n="dL2V1">הלקוחה נעצרת ליד שדה כרטיס האשראי.</div>
+                <div class="kv-key" data-i18n="dL2K1">נקודת העצירה</div>
+                <div class="kv-val" data-i18n="dL2V1">הלקוחה נעצרת ליד שדה כרטיס האשראי במסך 3.</div>
               </div>
               <div class="kv-row">
                 <div class="kv-key" data-i18n="dL2K2">ההסבר המפתה</div>
-                <div class="kv-val" data-i18n="dL2V2">"הטופס ארוך מדי". אבל יש בו רק שלושה שדות.</div>
+                <div class="kv-val" data-i18n="dL2V2">"הטופס ארוך מדי". אבל יש בו רק שני שדות.</div>
               </div>
               <div class="kv-row">
                 <div class="kv-key" data-i18n="dL2K3">ההשערה</div>
-                <div class="kv-val" data-i18n="dL2V3">מבקשים ממנה להתחייב לפני שהיא יודעת אם תחויב עכשיו. התשובה כבר קיימת, אבל מופיעה מסך אחד מאוחר מדי.</div>
+                <div class="kv-val" data-i18n="dL2V3">מבקשים ממנה להתחייב לפני שהיא יודעת אם תחויב עכשיו. התשובה ("לא חויבתם") כבר קיימת, אבל מופיעה מסך אחד מאוחר מדי.</div>
               </div>
               <div class="kv-row">
-                <div class="kv-key" data-i18n="dL2K4">איך נדע אם טעינו</div>
-                <div class="kv-val" data-i18n="dL2V4">אם גם כשהתנאים כתובים ליד השדה אנשים ממשיכים להיעצר באותו מקום, ההשערה שגויה.</div>
+                <div class="kv-key" data-i18n="dL2K4">מה עובד ומה עדיין לא ידוע</div>
+                <div class="kv-val" data-i18n="dL2V4">השירות והמועד כבר נבחרו והביטול באמת ללא עלות. מצילומי המסך בלבד לא ידוע כמה לקוחות נעצרות כאן בפועל או פונות בטלפון במקום.</div>
+              </div>
+              <div class="kv-row">
+                <div class="kv-key" data-i18n="dL2K5">איך נדע אם טעינו</div>
+                <div class="kv-val" data-i18n="dL2V5">אם גם כשהתנאים כתובים ליד השדה אנשים ממשיכים להיעצר באותו מקום, ההשערה שגויה.</div>
               </div>
             </div>
           </section>
 
-          <!-- Layer 3: במה זה תלוי -->
+          <!-- Part 3: מה המהלך האחד ששווה לבדוק -->
           <section class="report-layer" aria-labelledby="layer-3-title">
             <div class="layer-header">
               <span class="layer-num" dir="ltr">03</span>
-              <h2 id="layer-3-title" class="layer-title" data-i18n="dL3Title">במה זה תלוי</h2>
+              <h2 id="layer-3-title" class="layer-title" data-i18n="dL3Title">מה המהלך האחד ששווה לבדוק</h2>
             </div>
-
-            <div class="kv-list">
-              <div class="kv-row">
-                <div class="kv-key" data-i18n="dL3K1">מה עובד לטובת התהליך</div>
-                <div class="kv-val" data-i18n="dL3V1">השירות והמועד כבר נבחרו. הביטול באמת ללא עלות.</div>
-              </div>
-              <div class="kv-row">
-                <div class="kv-key" data-i18n="dL3K2">מה חוסם</div>
-                <div class="kv-val" data-i18n="dL3V2">אין תשובה לשאלה "מחייבים אותי עכשיו?" ברגע שבו היא עולה.</div>
-              </div>
-              <div class="kv-row">
-                <div class="kv-key" data-i18n="dL3K3">מה עדיין לא ידוע</div>
-                <div class="kv-val" data-i18n="dL3V3">כמה לקוחות נעצרות כאן בפועל, וכמה מהן קובעות בטלפון במקום.</div>
-              </div>
-            </div>
-          </section>
-
-          <!-- Layer 4: מה כדאי לעשות -->
-          <section class="report-layer" aria-labelledby="layer-4-title">
-            <div class="layer-header">
-              <span class="layer-num" dir="ltr">04</span>
-              <h2 id="layer-4-title" class="layer-title" data-i18n="dL4Title">מה כדאי לעשות</h2>
-            </div>
-            <p class="layer-intro" data-i18n="dL4Intro">אותם ארבעה מסכים. ההמלצה משתנה לפי מה שקורה אצלכם בפועל:</p>
+            <p class="layer-intro" data-i18n="dL3Intro">אותם ארבעה מסכים. ההמלצה משתנה לפי ההקשר שתיארתם לנו על מה שקורה אצלכם בפועל (דוגמה למבנה בלבד, לא נתוני לקוח):</p>
 
             <div class="verdict-tabs" role="tablist" aria-label="בחירת תוצאה אפשרית" data-i18n-aria="dVerdictTabsAria">
               <button type="button" class="verdict-tab" role="tab" aria-selected="true" data-verdict="change" data-i18n="dTabChange">יש שינוי שכדאי לבדוק</button>
@@ -215,7 +203,7 @@
 
             <div class="verdict-panel" role="tabpanel" aria-live="polite">
               <div class="verdict-col">
-                <span class="verdict-col-label" data-i18n="dEvidenceLabel">מה רואים בנתונים</span>
+                <span class="verdict-col-label" data-i18n="dEvidenceLabel">מתי תתקבל ההמלצה הזו</span>
                 <p id="verdict-evidence" class="verdict-col-text"></p>
               </div>
               <div class="verdict-col">
@@ -249,7 +237,6 @@
         </a>
         <div class="footer-tagline" dir="ltr">
           <span>Complex within. Simple for you.</span>
-          <span class="footer-whisper">· Where is the X?</span>
         </div>
       </div>
 

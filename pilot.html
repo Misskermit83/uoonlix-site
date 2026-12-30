@@ -4,11 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>UoonLiX | בקשת אבחון</title>
-  <meta name="description" content="שלחו 3-5 צילומי מסך ותיאור קצר וקבלו אבחון ממוקד למייל תוך 48 שעות. ללא צורך בגישה למערכת שלכם.">
+  <meta name="description" content="שולחים 3-5 צילומי מסך ותיאור קצר ומקבלים למייל תוך 48 שעות דוח ב-3 חלקים: איפה העצירה, למה זה קורה, ומה המהלך האחד ששווה לבדוק.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="UoonLiX | בקשת אבחון">
-  <meta property="og:description" content="כמה צילומי מסך ותיאור קצר. זה כל מה שאנחנו צריכים.">
-  <meta property="og:image" content="assets/og-card.png">
+  <meta property="og:site_name" content="UoonLiX">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:title" content="UoonLiX | שליחת צילומי מסך לאבחון">
+  <meta property="og:description" content="שולחים 3-5 צילומי מסך ותיאור קצר ומקבלים למייל דוח ב-3 חלקים: איפה העצירה, למה זה קורה, ומה המהלך האחד ששווה לבדוק.">
+  <meta property="og:image" content="https://uoonlix.com/assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UoonLiX | שליחת צילומי מסך לאבחון">
+  <meta name="twitter:description" content="שולחים 3-5 צילומי מסך ותיאור קצר ומקבלים למייל דוח ב-3 חלקים: איפה העצירה, למה זה קורה, ומה המהלך האחד ששווה לבדוק.">
+  <meta name="twitter:image" content="https://uoonlix.com/assets/og-card.png">
   <link rel="icon" type="image/svg+xml" href="assets/UoonLiX_swirl.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,7 +39,7 @@
     <div class="container">
       <div class="pilot-wrap">
         <div class="pilot-card">
-          <h1 class="pilot-title" data-i18n="pilotTitle">בואו נבדוק איפה המשתמשים שלכם נתקעים.</h1>
+          <h1 class="pilot-title" data-i18n="pilotTitle">בואו נבדוק איפה המשתמשים שלכם נעצרים.</h1>
           <p class="pilot-subtitle" data-i18n="pilotSubtitle">כמה צילומי מסך ותיאור קצר. זה כל מה שאנחנו צריכים.</p>
 
           <div class="pilot-divider" aria-hidden="true"></div>
@@ -72,7 +78,7 @@
 
             <div class="field-group">
               <label class="field-label" for="pilot-files" data-i18n="fFilesLabel">צרפו 3-5 צילומי מסך לפי הסדר</label>
-              <p class="field-hint" data-i18n="fFilesHint">צלמו את השלבים לפי הסדר, מתחילת הפעולה ועד לסיומה או לעצירה.</p>
+              <p class="field-hint" data-i18n="fFilesHint">צלמו את השלבים לפי הסדר, מתחילת הפעולה ועד לסיומה או לעצירה (נדרש לפחות צילום מסך אחד).</p>
               <div id="pilot-dropzone" class="dropzone" role="button" tabindex="0" aria-describedby="dropzone-caption">
                 <input
                   id="pilot-files"
@@ -90,7 +96,7 @@
                   </svg>
                 </span>
                 <span class="dropzone-action" data-i18n="fDropAction">בחירת קבצים או גרירה לכאן</span>
-                <span id="dropzone-caption" class="dropzone-caption" data-i18n="fDropCaption">ללא פרטים אישיים של לקוחות · PNG, JPG או WebP · עד 5 קבצים (עד 8MB לקובץ)</span>
+                <span id="dropzone-caption" class="dropzone-caption" data-i18n="fDropCaption">ללא פרטים אישיים של לקוחות · PNG, JPG או WebP · עד 5 קבצים (לפחות 1, עד 8MB לקובץ)</span>
               </div>
               <ul id="pilot-file-list" class="file-list" aria-live="polite"></ul>
               <p id="pilot-file-note" class="upload-note" hidden></p>
@@ -148,7 +154,7 @@
           </div>
           <div class="trust-qa-item">
             <h2 class="trust-qa-q" data-i18n="qa3Q">מה מקבלים בתשובה?</h2>
-            <p class="trust-qa-a" data-i18n="qa3A">דוח קצר וברור למייל תוך 48 שעות: איפה המשתמשים נעצרים, למה זה קורה, ומה הדבר האחד ששווה לבדוק.</p>
+            <p class="trust-qa-a" data-i18n="qa3A">דוח קצר וברור למייל תוך 48 שעות ב-3 חלקים: (1) איפה העצירה, (2) למה זה קורה, (3) מה המהלך האחד ששווה לבדוק.</p>
           </div>
         </section>
       </div>
@@ -164,7 +170,6 @@
         </a>
         <div class="footer-tagline" dir="ltr">
           <span>Complex within. Simple for you.</span>
-          <span class="footer-whisper">· Where is the X?</span>
         </div>
       </div>
 

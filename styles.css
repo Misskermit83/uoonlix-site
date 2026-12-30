@@ -1921,3 +1921,212 @@ html[lang="en"] .hero-title {
     padding: 6px 13px;
   }
 }
+
+
+/* ==========================================================================
+   V5 Green Technical & Credibility Additions
+   - 3-Step Text "How It Works" Section (index.html)
+   - Sample Notice Pill (demo.html)
+   - Required-Screenshot Dropzone Error State (pilot.html)
+   - Branded 404 Page (404.html)
+   ========================================================================== */
+
+.section-how {
+  background: var(--bg-subtle);
+  border-top: 1px solid rgba(20, 44, 67, 0.055);
+  padding: clamp(56px, 7vw, 84px) 0;
+}
+
+.how-head {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto clamp(28px, 4vw, 40px);
+}
+
+.how-head .section-eyebrow {
+  margin-bottom: 10px;
+  color: var(--teal-text);
+  font-weight: 600;
+}
+
+.how-title {
+  margin: 0;
+  color: var(--navy);
+  font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.how-grid {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 900px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.how-step {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px 24px 24px;
+  box-shadow: 0 1px 2px rgba(20, 44, 67, 0.025), 0 10px 28px rgba(20, 44, 67, 0.04);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.how-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: var(--teal-soft);
+  color: var(--teal-text);
+  font-family: var(--font-en);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.how-step-title {
+  margin: 2px 0 0;
+  color: var(--navy);
+  font-size: 1.03rem;
+  font-weight: 700;
+  line-height: 1.38;
+}
+
+.how-step-desc {
+  margin: 0;
+  color: var(--body);
+  font-size: 0.92rem;
+  line-height: 1.62;
+}
+
+.sample-notice {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 18px auto 0;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(20, 44, 67, 0.055);
+  border: 1px solid rgba(20, 44, 67, 0.13);
+  color: var(--navy);
+  font-size: 0.84375rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.dropzone.is-error {
+  border-color: rgba(185, 28, 28, 0.55);
+  background: rgba(185, 28, 28, 0.03);
+}
+
+/* Branded 404 Page */
+.notfound-main {
+  min-height: calc(100vh - 76px - 128px);
+  background: linear-gradient(180deg, var(--bg-subtle) 0%, var(--bg) 420px);
+  padding: clamp(64px, 10vh, 112px) 0;
+  display: flex;
+  align-items: center;
+}
+
+.notfound-card {
+  max-width: 560px;
+  margin: 0 auto;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: clamp(36px, 5vw, 52px) clamp(26px, 5vw, 44px);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.notfound-code {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: var(--teal-soft);
+  color: var(--teal-text);
+  font-family: var(--font-en);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.notfound-title {
+  margin: 4px 0 0;
+  color: var(--navy);
+  font-size: clamp(1.55rem, 3vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.notfound-desc {
+  margin: 0;
+  max-width: 440px;
+  color: var(--body);
+  font-size: 0.96875rem;
+  line-height: 1.65;
+}
+
+.notfound-actions {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.notfound-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.notfound-dot {
+  color: var(--muted);
+}
+
+@media (max-width: 720px) {
+  .how-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .how-step {
+    padding: 20px 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .header-inner {
+    gap: 10px;
+  }
+
+  .header-actions {
+    gap: 10px;
+  }
+
+  .header-link {
+    font-size: 0.8125rem;
+  }
+}
