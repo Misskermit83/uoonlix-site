@@ -141,6 +141,7 @@ button, input, textarea {
   align-items: center;
   gap: 10px;
   flex-shrink: 0;
+  direction: ltr;
   transition: opacity 200ms var(--ease);
 }
 
@@ -156,14 +157,29 @@ button, input, textarea {
 }
 
 .brand-wordmark {
-  font-family: var(--font-en);
-  font-size: 1.42rem;
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 1;
+  font-family: 'Rubik', 'Heebo', var(--font-en), sans-serif;
+  font-size: 1.56rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 0.88;
   display: inline-flex;
   align-items: baseline;
+  direction: ltr;
   user-select: none;
+}
+
+.wm-oo {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 -0.024em;
+  transform: translateY(0.055em);
+}
+
+.wm-oo-svg {
+  width: 1.065em;
+  height: 0.661em;
+  display: block;
+  overflow: visible;
 }
 
 .wm-uoon {
@@ -180,6 +196,53 @@ button, input, textarea {
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+/* Footer Option 1 Horizontal Balanced Master Lockup */
+.brand-lockup-v3 {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  direction: ltr;
+}
+
+.brand-lockup-v3 .brand-swirl {
+  width: 48px;
+  height: 45px;
+}
+
+.brand-lockup-col {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.brand-lockup-v3 .brand-wordmark {
+  font-size: 41px;
+}
+
+.brand-lockup-slogan {
+  font-family: 'Montserrat', var(--font-en), sans-serif;
+  font-weight: 700;
+  font-size: 7.2px;
+  letter-spacing: 0.052em;
+  text-transform: uppercase;
+  line-height: 1.1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  white-space: nowrap;
+  padding: 0 1px;
+}
+
+.brand-lockup-slogan .slogan-left {
+  color: var(--navy);
+}
+
+.brand-lockup-slogan .slogan-right {
+  color: #0E7C86;
 }
 
 .header-actions {
@@ -1558,7 +1621,21 @@ html[lang="en"] .hero-title {
   }
 
   .brand-wordmark {
-    font-size: 1.28rem;
+    font-size: 1.38rem;
+  }
+
+  .brand-lockup-v3 .brand-swirl {
+    width: 40px;
+    height: 38px;
+  }
+
+  .brand-lockup-v3 .brand-wordmark {
+    font-size: 34px;
+  }
+
+  .brand-lockup-slogan {
+    font-size: 6px;
+    gap: 7px;
   }
 
   .header-actions {
